@@ -410,7 +410,8 @@ const faqs = [
       font-family: var(--font-heading);
       font-size: 0.9375rem;
       font-weight: 500;
-      color: var(--color-secondary);
+      /* Merkblauw op --color-bg: 7,2:1 (WCAG AA vraagt 4,5:1; teal was 2,5:1). */
+      color: var(--color-primary);
       margin-bottom: 0.5rem;
     }
 
@@ -641,6 +642,11 @@ const faqs = [
     @media (min-width: 1025px) {
       .pp-hero {
         padding: 4.5rem 0 3rem;
+      }
+
+      .pp-eyebrow {
+        font-size: 1.125rem;
+        font-weight: 600;
       }
     }
   </style>
