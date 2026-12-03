@@ -37,18 +37,25 @@ const screens = [
 // Rekenvoorbeeld: verzonnen getallen, door mij gerekend (lexicon: "in dit voorbeeld").
 // Peildatum 1 januari, een heel jaar: 52 weken, geen vakantieweken. Geen jaartal (besluit 3 dec).
 // Werkgeverslasten 17,54%: het lage tarief 2026, zoals de app het als keuze aanbiedt.
-// Zorgverlener A: €20 x 12 uur x 52 weken = €12.480, plus 17,54% werkgeverslasten = €14.668,992 (getoond als €14.669).
-// Zorgverlener B (zzp): €35 x 6 uur x 52 weken = €10.920.
-// Over: €40.000 - €25.588,992 = €14.411,008 (getoond als €14.411).
-// Wijziging A vanaf juli naar 16 uur: €20 x (12 x 26 + 16 x 26) x 1,1754 = €17.113,824;
-// totaal €28.033,824; over €11.966,176 (getoond als €11.966).
+// Wlz-budget € 60.000 (zelfde als de video). Rekenen zoals de app: uurtarief x uren, plus werkgeverslasten
+// waar die aan staan; vast maandbedrag x 12; geen aparte vakantiegeldberekening.
+// Zorgverlener A (arbeidsovereenkomst): €21 x 20 uur x 52 weken = €21.840, plus 17,54% = €25.670,736 (getoond als €25.671).
+// Zorgverlener B (zzp): €42 x 6 uur x 52 weken = €13.104.
+// Zorgverlener C (familielid, zorgovereenkomst, vast per maand, geen werkgeverslasten): €1.500 x 12 = €18.000.
+// Totaal €56.774,736; over: €60.000 - €56.774,736 = €3.225,264 (getoond als €3.225).
+// Wijziging A vanaf juli naar 24 uur: extra €21 x 4 x 26 x 1,1754 = €2.567,074;
+// over €3.225,264 - €2.567,074 = €658,190 (getoond als €658).
 const example = [
-  { label: "Je budget voor het hele jaar", value: "€ 40.000" },
+  { label: "Je budget voor het hele jaar", value: "€ 60.000" },
   {
-    label: "Zorgverlener A, met arbeidsovereenkomst: 12 uur per week, € 20 per uur, 17,54% werkgeverslasten",
-    value: "€ 14.669",
+    label: "Zorgverlener A, met arbeidsovereenkomst: 20 uur per week, € 21 per uur, 17,54% werkgeverslasten",
+    value: "€ 25.671",
   },
-  { label: "Zorgverlener B, zzp'er: 6 uur per week, € 35 per uur", value: "€ 10.920" },
+  { label: "Zorgverlener B, zzp'er: 6 uur per week, € 42 per uur", value: "€ 13.104" },
+  {
+    label: "Zorgverlener C, familielid met zorgovereenkomst: vast € 1.500 per maand, geen werkgeverslasten",
+    value: "€ 18.000",
+  },
 ];
 
 const steps = [
@@ -223,7 +230,7 @@ const faqs = [
       </p>
       <p>
         In dit voorbeeld is het 1 januari. Je budget voor het hele jaar is
-        € 40.000 en twee zorgverleners werken het hele jaar, 52 weken.
+        € 60.000, uit de Wlz. Drie zorgverleners werken het hele jaar, 52 weken.
       </p>
       <dl class="pp-example border-soft">
         {
@@ -236,12 +243,12 @@ const faqs = [
         }
         <div class="pp-example__row pp-example__total">
           <dt>In dit voorbeeld blijft er eind december over</dt>
-          <dd>€ 14.411</dd>
+          <dd>€ 3.225</dd>
         </div>
       </dl>
       <p>
-        Gaat zorgverlener A vanaf juli 16 uur per week werken, dan blijft er in
-        dit voorbeeld € 11.966 over. Dat zie je in Vooruitblik voordat je iets
+        Gaat zorgverlener A vanaf juli 24 uur per week werken, dan blijft er in
+        dit voorbeeld € 658 over. Dat zie je in Vooruitblik voordat je iets
         afspreekt.
       </p>
       <p class="pp-small">
