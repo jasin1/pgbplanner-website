@@ -35,19 +35,20 @@ const screens = [
 ];
 
 // Rekenvoorbeeld: verzonnen getallen, door mij gerekend (lexicon: "in dit voorbeeld").
-// Peildatum 1 juli, 26 weken tot en met december, geen vakantieweken.
+// Peildatum 1 januari, een heel jaar: 52 weken, geen vakantieweken. Geen jaartal (besluit 3 dec).
 // Werkgeverslasten 17,54%: het lage tarief 2026, zoals de app het als keuze aanbiedt.
-// Zorgverlener A: €20 x 12 uur x 26 weken = €6.240, plus 17,54% werkgeverslasten = €7.334,496 (getoond als €7.334).
-// Zorgverlener B (zzp): €35 x 6 uur x 26 weken = €5.460.
-// Over: €20.500 - €12.794,496 = €7.705,504 (getoond als €7.706).
-// Wijziging A naar 16 uur: €20 x 16 x 26 x 1,1754 = €9.779,33; totaal €15.239,33; over €5.260,67.
+// Zorgverlener A: €20 x 12 uur x 52 weken = €12.480, plus 17,54% werkgeverslasten = €14.668,992 (getoond als €14.669).
+// Zorgverlener B (zzp): €35 x 6 uur x 52 weken = €10.920.
+// Over: €40.000 - €25.588,992 = €14.411,008 (getoond als €14.411).
+// Wijziging A vanaf juli naar 16 uur: €20 x (12 x 26 + 16 x 26) x 1,1754 = €17.113,824;
+// totaal €28.033,824; over €11.966,176 (getoond als €11.966).
 const example = [
-  { label: "Nog in je budget op 1 juli", value: "€ 20.500" },
+  { label: "Je budget voor het hele jaar", value: "€ 40.000" },
   {
     label: "Zorgverlener A, met arbeidsovereenkomst: 12 uur per week, € 20 per uur, 17,54% werkgeverslasten",
-    value: "€ 7.334",
+    value: "€ 14.669",
   },
-  { label: "Zorgverlener B, zzp'er: 6 uur per week, € 35 per uur", value: "€ 5.460" },
+  { label: "Zorgverlener B, zzp'er: 6 uur per week, € 35 per uur", value: "€ 10.920" },
 ];
 
 const steps = [
@@ -63,7 +64,12 @@ const faqs = [
   {
     question: "Waarom niet mijn eigen spreadsheet?",
     answer:
-      "Een spreadsheet die je zelf hebt gemaakt en kent, werkt. Het verschil zit in het bijhouden en vooruitkijken. In PGB Planner vul je je zorgverleners, tarieven en werkgeverslasten één keer in. Wat er tot december nog aankomt, wordt voor je uitgerekend. Wil je weten wat extra uren of een nieuw tarief doen, dan probeer je dat uit zonder formules aan te passen.",
+      "Een spreadsheet die je zelf hebt gemaakt en kent, werkt. Het verschil zit in het vooruitkijken. PGB Planner rekent uit wat er tot december nog aankomt en wat er dan overblijft. Daarvoor vul je je zorgverleners, tarieven en werkgeverslasten één keer in en houd je je uren bij. Wil je weten wat extra uren of een nieuw tarief doen, dan probeer je dat uit zonder formules aan te passen.",
+  },
+  {
+    question: "Wat heb ik eraan na de eerste keer?",
+    answer:
+      "Je pgb-jaar verandert. Komt er een nieuwe zorgverlener bij, gaat een tarief omhoog of past het zorgkantoor je budget aan, dan voer je dat in en zie je meteen wat er eind december overblijft. Zo weet je op tijd of je moet bijsturen.",
   },
   {
     question: "Waar staan mijn gegevens?",
@@ -88,7 +94,7 @@ const faqs = [
   {
     question: "Wat gebeurt er na de 21 dagen?",
     answer:
-      "Je probeert PGB Planner 21 dagen gratis, met alle functies, ook Vooruitblik. Je vult geen betaalgegevens in en de proefperiode stopt automatisch. Wil je daarna verder, dan kost PGB Planner €20 per maand, inclusief btw. Je kunt maandelijks opzeggen.",
+      "Je probeert PGB Planner 21 dagen gratis, met alle functies, ook Vooruitblik. Je vult geen betaalgegevens in en de proefperiode stopt automatisch. Wil je daarna verder, dan kost PGB Planner € 20 per maand, inclusief btw. Je kunt maandelijks opzeggen.",
   },
 ];
 ---
@@ -114,13 +120,14 @@ const faqs = [
       <p class="pp-eyebrow">Software voor je pgb-administratie</p>
       <h1 class="font-color-primary">Kom je uit met je pgb-budget?</h1>
       <p class="body-large">
-        PGB Planner houdt je pgb-administratie bij en rekent uit wat er eind
-        december overblijft. Met je eigen zorgverleners, uren en tarieven.
+        PGB Planner rekent uit of je uitkomt met je pgb-budget en wat er eind
+        december overblijft. Met je eigen zorgverleners, uren en tarieven, die
+        je erin bijhoudt.
       </p>
       <div class="pp-cta">
         <a class="btn btn-primary" href={REGISTRATION_URL} data-position="hero">Probeer 21 dagen gratis</a>
         <p class="pp-note">
-          Geen betaalgegevens nodig. Daarna €20 per maand, maandelijks opzegbaar.
+          Geen betaalgegevens nodig. Daarna € 20 per maand, maandelijks opzegbaar.
         </p>
       </div>
       <div class="pp-shot border-soft">
@@ -211,8 +218,8 @@ const faqs = [
     <div class="container pp-narrow">
       <h2>Een voorbeeld</h2>
       <p>
-        In dit voorbeeld is het 1 juli. Er staat nog € 20.500 in het budget en
-        twee zorgverleners werken tot en met december, 26 weken.
+        In dit voorbeeld is het 1 januari. Je budget voor het hele jaar is
+        € 40.000 en twee zorgverleners werken het hele jaar, 52 weken.
       </p>
       <dl class="pp-example border-soft">
         {
@@ -225,12 +232,12 @@ const faqs = [
         }
         <div class="pp-example__row pp-example__total">
           <dt>In dit voorbeeld blijft er eind december over</dt>
-          <dd>€ 7.706</dd>
+          <dd>€ 14.411</dd>
         </div>
       </dl>
       <p>
         Gaat zorgverlener A vanaf juli 16 uur per week werken, dan blijft er in
-        dit voorbeeld € 5.261 over. Dat zie je in Vooruitblik voordat je iets
+        dit voorbeeld € 11.966 over. Dat zie je in Vooruitblik voordat je iets
         afspreekt.
       </p>
       <p class="pp-small">
@@ -322,7 +329,7 @@ const faqs = [
           Met Vooruitblik weet je op tijd waar je staat.
         </p>
         <p class="txt-w-60ch">
-          21 dagen gratis proberen. Geen betaalgegevens nodig. Daarna €20 per
+          21 dagen gratis proberen. Geen betaalgegevens nodig. Daarna € 20 per
           maand, maandelijks opzegbaar.
         </p>
         <div class="btn-one-wrapper">
