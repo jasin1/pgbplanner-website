@@ -644,9 +644,12 @@ const faqs = [
         padding: 4.5rem 0 3rem;
       }
 
+      /* Desktop: grote tekst (20px, 600), eis 3:1. --color-l-blue (CTA-knop) haalt 4,40:1 op --color-bg.
+         Mobiel blijft --color-primary: daar is de tekst klein (eis 4,5:1) en haalt l-blue dat net niet. */
       .pp-eyebrow {
-        font-size: 1.125rem;
+        font-size: 1.25rem;
         font-weight: 600;
+        color: var(--color-l-blue);
       }
     }
   </style>
