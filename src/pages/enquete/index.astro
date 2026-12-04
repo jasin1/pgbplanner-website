@@ -1,0 +1,15 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TallyEmbed from "../../components/TallyEmbed.astro";
+
+export const prerender = true;
+
+const title = "Hoe houd jij je pgb bij?";
+---
+
+<BaseLayout title={title} noindex={true}>
+  <div class="content-wrapper">
+    <h1 class="font-color-l-blue">{title}</h1>
+    <TallyEmbed formId="X5W7XO" title={title} />
+  </div>
+</BaseLayout>

@@ -4,7 +4,16 @@ import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 
 // /vooruitblik/ redirects to /pgb-administratie-software (public/_redirects).
-const excludedFromSitemap = ['/bedankt/', '/bedankt-feedback/', '/email-bevestigen/', '/vooruitblik/'];
+const excludedFromSitemap = [
+  '/bedankt/',
+  '/bedankt-feedback/',
+  '/email-bevestigen/',
+  '/vooruitblik/',
+  '/enquete/',
+  '/enquete/bedankt/',
+  '/enquete-gestopt/',
+  '/enquete-gestopt/bedankt/',
+];
 
 export default defineConfig({
   site: 'https://www.pgbplanner.nl',

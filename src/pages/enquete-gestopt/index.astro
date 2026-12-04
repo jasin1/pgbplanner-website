@@ -1,0 +1,15 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TallyEmbed from "../../components/TallyEmbed.astro";
+
+export const prerender = true;
+
+const title = "Je ervaring met PGB Planner";
+---
+
+<BaseLayout title={title} noindex={true}>
+  <div class="content-wrapper">
+    <h1 class="font-color-l-blue">{title}</h1>
+    <TallyEmbed formId="5X1YRM" title={title} />
+  </div>
+</BaseLayout>

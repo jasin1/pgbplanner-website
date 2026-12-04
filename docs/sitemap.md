@@ -54,6 +54,16 @@ Update this file when pages are added, removed, or renamed.
 **Layout:** BaseLayout
 **Notes:** `noindex`, excluded from the XML sitemap via the filter in `astro.config.mjs`
 
+### /enquete and /enquete-gestopt (enquete/index.astro, enquete-gestopt/index.astro)
+**Purpose:** Survey pages with an embedded Tally form: /enquete for budget holders (form X5W7XO), /enquete-gestopt for stopped trials (form 5X1YRM)
+**Layout:** BaseLayout (prerendered) + TallyEmbed component
+**Notes:** `noindex`, excluded from the XML sitemap. Tally's embed.js passes `?bron=` on to the hidden field `bron`; one link per channel, e.g. `/enquete?bron=<channel>`. Tally redirects to the thank-you page below on completion (setting in Tally)
+
+### /enquete/bedankt and /enquete-gestopt/bedankt (enquete/bedankt.astro, enquete-gestopt/bedankt.astro)
+**Purpose:** Thank-you pages after the survey, with a link to the homepage
+**Layout:** BaseLayout (prerendered)
+**Notes:** `noindex`, excluded from the XML sitemap
+
 ### /bedankt-feedback (bedankt-feedback.astro)
 **Purpose:** Thank-you page after completing a Tally feedback form from email — public page, user may or may not be logged in
 **Layout:** BaseLayout
