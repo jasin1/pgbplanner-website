@@ -99,7 +99,9 @@ bevoegdheidsvraag, geen geruststelling.
 - Vervolgprobleem: land ik in december op de marge die ik wil
 - Inhoudelijk moment: direct na het rekenvoorbeeld waarin de lezer zijn
   benodigde restruimte bepaalt
-- Bestemming: homepage
+- Bestemming: productpagina,
+  `/pgb-administratie-software/?via=pgb-budget-overhouden`
+  (besluit 4 december 2026, spec sectie 8)
 
 Copy, letterlijk over te nemen door Claude Code:
 

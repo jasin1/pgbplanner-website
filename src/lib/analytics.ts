@@ -7,6 +7,8 @@ const SEARCH_ENGINES = ['google', 'bing', 'duckduckgo', 'yahoo', 'ecosia', 'star
 const REGISTRATION_SELECTOR = 'a[href^="https://app.pgbplanner.nl/registreer"]';
 const BLOG_CTA_SELECTOR = '.article-content .product-cta a[data-position], .sticky-cta a[data-position]';
 const INLINE_CTA_SELECTOR = '.article-content .product-cta';
+const PRODUCT_PAGE_SLUG = 'pgb-administratie-software';
+const VIA_PATTERN = /^[a-z0-9-]{1,100}$/;
 
 type FirstTouch = {
   source: string;
@@ -78,6 +80,14 @@ export function ensureFirstTouch(): void {
   }
 }
 
+// On the product page every signup link carries `via`: the article that sent the
+// visitor (inline blog CTAs link here with ?via=<slug>), else the page's own slug.
+function productPageVia(): string | undefined {
+  if (window.location.pathname.replace(/\/$/, '') !== `/${PRODUCT_PAGE_SLUG}`) return undefined;
+  const via = new URLSearchParams(window.location.search).get('via');
+  return via && VIA_PATTERN.test(via) ? via : PRODUCT_PAGE_SLUG;
+}
+
 export function applyUtmsToRegistrationLinks(): void {
   // Without localStorage (private mode, blocked storage) the source of the
   // current page view is used, so the app still receives a source.
@@ -94,6 +104,7 @@ export function applyUtmsToRegistrationLinks(): void {
   // the post that brought the visitor in.
   const articleSlug = document.body.dataset.pageType === 'blog' ? document.body.dataset.pageSlug : undefined;
   const blogCtas = new Set(document.querySelectorAll<HTMLAnchorElement>(BLOG_CTA_SELECTOR));
+  const pageVia = productPageVia();
 
   document.querySelectorAll<HTMLAnchorElement>(REGISTRATION_SELECTOR).forEach((el) => {
     try {
@@ -102,6 +113,7 @@ export function applyUtmsToRegistrationLinks(): void {
         if (value) url.searchParams.set(key, value);
       });
       if (articleSlug && blogCtas.has(el)) url.searchParams.set('via', articleSlug);
+      else if (pageVia) url.searchParams.set('via', pageVia);
       el.href = url.toString();
     } catch {
       // malformed href — leave untouched

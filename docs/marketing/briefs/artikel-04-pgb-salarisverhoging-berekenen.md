@@ -215,23 +215,28 @@ goedkeuren; die staat niet in de bronnen. Zie claimlijst.
 - Vervolgprobleem: past deze extra jaarlast straks in mijn echte budget,
   met mijn andere zorgverleners erbij, zodra het nieuwe jaar loopt
 - Inhoudelijk moment: direct na het rekenvoorbeeld
-- Bestemming: homepage
+- Bestemming: productpagina,
+  `/pgb-administratie-software/?via=pgb-salarisverhoging-berekenen`
+  (besluit 4 december 2026, spec sectie 8)
 
-Productgrens (audit app, 16 september 2026, commit 902f0c1): de app
-rekent alleen met het lopende kalenderjaar en schakelt op 1 januari
-automatisch over. Geen 2027 vooruit, geen loonwijziging met ingangsdatum
-in de toekomst, geen scenario's naast elkaar, geen toets op het
-maximumtarief. Werkgeverslasten komen bovenop het loon. De CTA belooft
-niets buiten deze grens.
+Productgrens bijgewerkt op 4 december 2026 (gecontroleerd in de app,
+docs/ux/04-year-model.md §7.5): sinds het jaarmodel live staat kun je je
+pgb-jaar 2027 al in december instellen. Een uurloon heeft geen
+ingangsdatum: een nieuw tarief geldt voor diensten die je vanaf dat moment
+invoert. Een verhoging per 1 januari kun je dus nog niet vooraf instellen.
+Alleen een vast maandbedrag kan per maand ingaan. Geen scenario's naast
+elkaar, geen toets op het maximumtarief. Werkgeverslasten komen bovenop
+het loon. De CTA belooft niets buiten deze grens.
 
-Copy, letterlijk over te nemen door Claude Code:
+Copy, ongewijzigd (besluit Jasin 4 december 2026; een tekst over 2027
+vooruit volgt pas als een uurloon met ingangsdatum in de app bestaat):
 
 - Kop: Reken vanaf januari met je nieuwe uurloon
 - Tekst: Zodra de verhoging ingaat, pas je het uurloon aan in PGB
   Planner. Je ziet dan per maand wat je zorgverleners kosten,
   werkgeverslasten meegerekend, en waar je aan het eind van het jaar
   uitkomt.
-- Knoptekst: Bekijk PGB Planner
+- Knoptekst: Bekijk hoe het werkt
 
 Gecontroleerd 16 september 2026: het dashboard toont in de kaart
 Vooruitblik de verwachte kosten en wat er naar verwachting overblijft aan

@@ -182,21 +182,25 @@ het verantwoordingsvrije bedrag.
 - Vervolgprobleem: blijft mijn jaar passen als er iets verandert, nu ik
   mijn budget weet
 - Inhoudelijk moment: direct na het rekenvoorbeeld
-- Bestemming: homepage
+- Bestemming: productpagina,
+  `/pgb-administratie-software/?via=toekenningsbeschikking-pgb-2027`
+  (besluit 4 december 2026, spec sectie 8)
 
-Productgrens (audit app, 16 september 2026, commit 902f0c1): de app rekent
-alleen met het lopende kalenderjaar en schakelt op 1 januari automatisch
-over. Een budget voor 2027 kan in december nog niet worden ingevoerd. Geen
-scenario's naast elkaar, geen toets op het maximumtarief. Werkgeverslasten
-komen bovenop het loon. De CTA belooft niets buiten deze grens.
+Productgrens bijgewerkt op 4 december 2026: sinds het jaarmodel live staat,
+kun je je pgb-jaar 2027 al in december instellen. Een uurloon heeft geen
+ingangsdatum (een nieuw tarief geldt voor diensten vanaf dat moment), dus
+de CTA noemt het uurloon niet. Geen scenario's naast elkaar, geen toets op
+het maximumtarief. Werkgeverslasten komen bovenop het loon. De CTA belooft
+niets buiten deze grens.
 
-Copy, letterlijk over te nemen door Claude Code:
+Copy, goedgekeurd door Jasin op 4 december 2026:
 
-- Kop: Houd je jaar bij vanaf januari
-- Tekst: Op 1 januari zet je het budget van je beschikking in PGB Planner,
-  met je zorgverleners en hun uurloon. Je ziet dan per maand wat er
-  uitgaat en waar je aan het eind van het jaar uitkomt.
-- Knoptekst: Bekijk PGB Planner
+- Kop: Zet je jaar 2027 nu al klaar
+- Tekst: Je kunt je pgb-jaar 2027 nu al instellen in PGB Planner, met het
+  budget van je beschikking en je zorgverleners. Op 1 januari
+  zie je dan meteen per maand wat er uitgaat en waar je eind december
+  uitkomt.
+- Knoptekst: Bekijk hoe het werkt
 
 Gecontroleerd 16 september 2026: het dashboard toont in de kaart
 Vooruitblik de verwachte kosten en wat er naar verwachting overblijft aan
