@@ -2,6 +2,8 @@
 import "../../src/styles/main.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import MinimalHeader from "../components/MinimalHeader.astro";
+import MinimalFooter from "../components/MinimalFooter.astro";
 
 const {
   title = "PGB Planner",
@@ -12,6 +14,7 @@ const {
   ogType = "website",
   noindex = false,
   hideHeader = false,
+  minimal = false, // logo-only header and privacy-only footer (survey pages)
 } = Astro.props;
 
 const documentTitle = titleTag ?? title;
@@ -98,12 +101,12 @@ if (pathname === "/") {
     <slot name="head" />
   </head>
   <body data-page-type={pageType} data-page-slug={pageSlug}>
-    {!hideHeader && <Header />}
+    {!hideHeader && (minimal ? <MinimalHeader /> : <Header />)}
     <a class="skip-link" href="#main">Direct naar inhoud</a>
     <main id="main">
       <slot />
     </main>
-    <Footer />
+    {minimal ? <MinimalFooter /> : <Footer />}
     <script>
       import {
         ensureFirstTouch,

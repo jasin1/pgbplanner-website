@@ -1,21 +1,14 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import SurveyThanks from "../../components/SurveyThanks.astro";
 
 export const prerender = true;
 ---
 
 <BaseLayout title="Dank je wel!" noindex={true}>
-  <div class="page-main">
-    <header class="margin-top-2">
-      <h1 class="font-color-l-blue">Dank je wel!</h1>
-    </header>
-    <section class="bedankt-txt-wrapper">
-      <p>
-        Fijn dat je de tijd nam. Je antwoorden helpen me om PGB Planner beter te maken.
-      </p>
-      <p>
-        <span class="inline-link-wrapper"><a class="inline-link" href="/">Naar de homepage</a></span>
-      </p>
-    </section>
-  </div>
+  <SurveyThanks
+    text="Fijn dat je de tijd nam. Je antwoorden helpen me om PGB Planner beter te maken."
+    buttonText="Naar pgbplanner.nl"
+    href="/"
+  />
 </BaseLayout>

@@ -1,0 +1,37 @@
+---
+// Header for focused pages (surveys): logo only, no navigation or CTAs.
+---
+
+<header class="minimal-header">
+  <div class="minimal-header__inner">
+    <a class="minimal-header__logo" href="/">
+      <img src="/main-logo-v2.svg" alt="PGB Planner" />
+    </a>
+  </div>
+</header>
+
+<style>
+  .minimal-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  }
+
+  .minimal-header__inner {
+    max-width: var(--container-w);
+    height: var(--header-h, 72px);
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+  }
+
+  .minimal-header__logo {
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+  }
+
+  .minimal-header__logo img {
+    height: 37px;
+    width: auto;
+  }
+</style>
