@@ -16,7 +16,7 @@ Users who log in are redirected to app.pgbplanner.nl — authentication and app 
 
 - **Framework:** Astro 5 (^5.12.8), SSR mode (`output: 'server'`); blog pages and `/vooruitblik` are prerendered (`export const prerender = true`)
 - **Adapter:** @astrojs/netlify (serverless functions + API routes)
-- **Integrations:** @astrojs/mdx (articles), @astrojs/sitemap (excludes `/bedankt/`, `/bedankt-feedback/`, `/email-bevestigen/`)
+- **Integrations:** @astrojs/mdx (articles), @astrojs/sitemap (excludes the pages in `excludedFromSitemap` in `astro.config.mjs`: thank-you, email confirmation, `/vooruitblik/` and the survey pages)
 - **Node:** 22 (`.nvmrc`, matches the Netlify build)
 - **Styling:** Custom CSS only — no Tailwind. Global `src/styles/main.css` + component-scoped `<style>` blocks
 - **Fonts:** Google Fonts — Inter (body), Lexend Deca (headings), BBH Sans Hegarty (decorative)
@@ -50,6 +50,7 @@ src/
 │   ├── bedankt.astro            # Thank-you after signing up for updates (noindex)
 │   ├── bedankt-feedback.astro   # Thank-you after feedback (noindex, no header)
 │   ├── email-bevestigen.astro   # Email confirmation screen (noindex)
+│   ├── enquete/, enquete-gestopt/ # Tally survey embeds (index) + thank-you pages (bedankt); noindex, not in sitemap
 │   ├── blog/index.astro         # Blog listing
 │   ├── blog/[...slug].astro     # Blog post renderer (prerendered, published posts only)
 │   └── api/contact.ts           # Contact form endpoint → reCAPTCHA check → n8n webhook

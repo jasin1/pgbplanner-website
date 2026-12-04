@@ -1,0 +1,14 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SurveyThanks from "../../components/SurveyThanks.astro";
+
+export const prerender = true;
+---
+
+<BaseLayout title="Dank je wel!" noindex={true}>
+  <SurveyThanks
+    text="Je antwoorden helpen me om PGB Planner beter te maken. Heb je aangegeven dat je op de hoogte wilt blijven? Dan hoor je binnenkort van me."
+    buttonText="Bekijk wat PGB Planner voor je doet"
+    href="/pgb-administratie-software/"
+  />
+</BaseLayout>
