@@ -44,11 +44,16 @@ Dat soort copy sluit onvoldoende aan op de vraag die de lezer op dat moment heef
 
 De CTA is een voortzetting van het artikel.
 
-Uitzondering, besloten op 13 november 2026: de knoptekst is overal gelijk,
-**Probeer 21 dagen gratis**, net als in de header. De knop zegt dan
-eerlijk waar hij heen gaat (de aanmelding, zie sectie 8). De sticky balk
-houdt één vaste zin over wat je krijgt. Kop en body van het inline blok
-blijven per artikel geschreven en vermijden de generieke copy hierboven.
+Uitzondering: de knoptekst is vast, zodat de knop eerlijk zegt waar hij
+heen gaat (zie sectie 8).
+
+- Inline blok, besloten op 4 december 2026: **Bekijk hoe het werkt**. Het
+  blok gaat naar de productpagina, niet naar de aanmelding.
+- Sticky balk, besloten op 13 november 2026: **Probeer 21 dagen gratis**,
+  net als in de header, met één vaste zin over wat je krijgt.
+
+Kop en body van het inline blok blijven per artikel geschreven en vermijden
+de generieke copy hierboven.
 
 ---
 
@@ -171,23 +176,26 @@ De CTA onderbreekt de betrouwbaarheid niet; hij markeert juist de overgang van i
 
 ## 8. Bestemming
 
-Standaardbestemming van alle product-CTA's op de blog (inline blok en
-sticky balk):
+Besloten op 4 december 2026, na de livegang van de nieuwe productpagina:
 
-**de aanmelding in de app: `https://app.pgbplanner.nl/registreer`**
+- **Inline blok:** de productpagina,
+  `/pgb-administratie-software/?via=<slug-van-het-artikel>`. Het blok is
+  de voortzetting van het artikel; de productpagina laat zien hoe PGB
+  Planner dat vervolgprobleem oplost, en heeft zelf aanmeldknoppen.
+- **Sticky balk:** de aanmelding in de app,
+  `https://app.pgbplanner.nl/registreer`. Dat blijft de snelle route voor
+  wie al wil starten.
 
-Besloten op 13 november 2026. Dit vervangt het besluit van 18 augustus
-2026 (CTA naar de homepage). Reden: van wie via een blog-CTA op de
-homepage landt, haakt ongeveer 85% daar af. De productpagina converteert
-nog niet en wordt eerst herbouwd. Wie op een product-CTA klikt, maakt
-vaak een account aan; de kortste route naar de aanmelding past daarbij.
+Dit vervangt voor het inline blok het besluit van 13 november 2026 (alles
+naar de aanmelding), dat gold zolang de productpagina nog niet converteerde.
+Daarvoor ging de CTA naar de homepage (18 augustus 2026); daar haakte
+ongeveer 85% af. De homepage blijft daarom geen bestemming.
 
-De UTM-brug naar de app blijft: links naar `/registreer` krijgen
-automatisch de first-touch-UTM's mee. De stap van artikel naar aanmelding
-blijft meetbaar (zie sectie 9).
-
-Na de nieuwe productpagina wordt opnieuw besloten, op basis van data: de
-CTA's naar de productpagina of direct naar de aanmelding.
+De bron blijft tot in de app zichtbaar: links naar `/registreer` krijgen
+automatisch de first-touch-UTM's mee, en `via` gaat mee. De sticky balk
+krijgt `via` van het artikel. De productpagina geeft de `via` uit haar URL
+door aan al haar aanmeldknoppen; zonder `via` zet ze haar eigen slug
+(`pgb-administratie-software`). Zie sectie 9.
 
 ---
 
@@ -204,11 +212,12 @@ Doel is later de route te kunnen analyseren:
 
 **artikelbezoek → product-CTA-klik → registratie → conversie**
 
-Sinds 13 november 2026 gaat de CTA direct naar de aanmelding (sectie 8),
-dus zonder tussenstap via homepage of productpagina. De klik is af te
-lezen via `blog_cta_clicked` en via `product_cta_clicked` met
-`page_type = blog`; de UTM-brug koppelt de bron aan de registratie in de
-app.
+De klik op een blog-CTA is af te lezen via `blog_cta_clicked`, met
+`page_slug` (artikel), `position` (`inline` of `sticky`) en `destination`.
+Sinds 4 december 2026 gaat het inline blok naar de productpagina (sectie
+8). De vervolgstap daar is `product_cta_clicked` op de productpagina; de
+`via` op de aanmeldlink koppelt die aan het artikel, en de UTM-brug
+koppelt de bron aan de registratie in de app.
 
 Een pageview zonder signup is op zichzelf geen voldoende signaal om te bepalen waar de funnel stokt.
 
@@ -257,13 +266,13 @@ De CTA-copy:
 
 Onderstaand voorbeeld illustreert de toon en structuur. Het is geen vaste
 tekst: kop en body worden per artikel opnieuw geschreven. De knoptekst is
-vast: **Probeer 21 dagen gratis** (zie sectie 2).
+vast: **Bekijk hoe het werkt** (zie sectie 2).
 
 ### Goed
 
 > **Wat betekent dit voor je budget tot het einde van het jaar?**  
 > Een hoger bedrag per uur werkt iedere maand door. Met PGB Planner kun je werkgeverslasten meenemen in je planning en vooruitkijken naar wat je huidige situatie voor de rest van het jaar betekent.  
-> **Probeer 21 dagen gratis**
+> **Bekijk hoe het werkt**
 
 (De component rendert de pijl als SVG; de knoptekst zelf bevat geen pijlteken.)
 
@@ -291,7 +300,8 @@ De auteur kiest per artikel:
 - welke tekst wordt gebruikt.
 
 De knoptekst en de bestemming kiest de auteur niet per artikel: die zijn
-vast (**Probeer 21 dagen gratis**, naar de aanmelding; zie sectie 2 en 8).
+vast (zie sectie 2 en 8). Wel zet de auteur de slug van het artikel als
+`via` in de link naar de productpagina.
 
 Geen complexe targeting, personalisatie of automatische plaatsingslogica.
 
