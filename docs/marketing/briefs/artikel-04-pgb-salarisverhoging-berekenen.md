@@ -219,21 +219,23 @@ goedkeuren; die staat niet in de bronnen. Zie claimlijst.
   `/pgb-administratie-software/?via=pgb-salarisverhoging-berekenen`
   (besluit 4 december 2026, spec sectie 8)
 
-Productgrens bijgewerkt op 4 december 2026: sinds het jaarmodel live staat,
-kun je je pgb-jaar 2027 al in december instellen, met het uurloon dat dan
-geldt. Een loonwijziging midden in het jaar met een ingangsdatum in de
-toekomst kan nog steeds niet; de CTA noemt daarom alleen een verhoging
-per januari. Geen scenario's naast elkaar, geen toets op het
-maximumtarief. Werkgeverslasten komen bovenop het loon. De CTA belooft
-niets buiten deze grens.
+Productgrens bijgewerkt op 4 december 2026 (gecontroleerd in de app,
+docs/ux/04-year-model.md §7.5): sinds het jaarmodel live staat kun je je
+pgb-jaar 2027 al in december instellen. Een uurloon heeft geen
+ingangsdatum: een nieuw tarief geldt voor diensten die je vanaf dat moment
+invoert. Een verhoging per 1 januari kun je dus nog niet vooraf instellen.
+Alleen een vast maandbedrag kan per maand ingaan. Geen scenario's naast
+elkaar, geen toets op het maximumtarief. Werkgeverslasten komen bovenop
+het loon. De CTA belooft niets buiten deze grens.
 
-Copy (concept 4 december 2026, ter goedkeuring bij Jasin):
+Copy, ongewijzigd (besluit Jasin 4 december 2026; een tekst over 2027
+vooruit volgt pas als een uurloon met ingangsdatum in de app bestaat):
 
-- Kop: Reken je nieuwe uurloon door voor heel 2027
-- Tekst: Gaat de verhoging in januari in? Dan zet je je pgb-jaar 2027 nu
-  al klaar in PGB Planner, met het nieuwe uurloon. Je ziet per maand wat
-  je zorgverleners kosten, werkgeverslasten meegerekend, en waar je eind
-  december uitkomt.
+- Kop: Reken vanaf januari met je nieuwe uurloon
+- Tekst: Zodra de verhoging ingaat, pas je het uurloon aan in PGB
+  Planner. Je ziet dan per maand wat je zorgverleners kosten,
+  werkgeverslasten meegerekend, en waar je aan het eind van het jaar
+  uitkomt.
 - Knoptekst: Bekijk hoe het werkt
 
 Gecontroleerd 16 september 2026: het dashboard toont in de kaart

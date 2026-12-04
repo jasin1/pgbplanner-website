@@ -37,7 +37,7 @@ De CTA is geen standaard advertentiebanner met algemene tekst zoals:
 
 - "Probeer PGB Planner";
 - "Start nu";
-- "21 dagen gratis";
+- "21 dagen gratis" als kop of tekst van het inline blok;
 - "Nooit meer zorgen over je PGB".
 
 Dat soort copy sluit onvoldoende aan op de vraag die de lezer op dat moment heeft en wordt snel visueel behang.
@@ -50,7 +50,10 @@ heen gaat (zie sectie 8).
 - Inline blok, besloten op 4 december 2026: **Bekijk hoe het werkt**. Het
   blok gaat naar de productpagina, niet naar de aanmelding.
 - Sticky balk, besloten op 13 november 2026: **Probeer 21 dagen gratis**,
-  net als in de header, met één vaste zin over wat je krijgt.
+  net als in de header, met één vaste zin over wat je krijgt. Hier is het
+  aanbod geen kop maar de knop naar de aanmelding: de knop zegt wat er
+  gebeurt als je klikt. Daarom valt het niet onder de generieke copy
+  hierboven.
 
 Kop en body van het inline blok blijven per artikel geschreven en vermijden
 de generieke copy hierboven.

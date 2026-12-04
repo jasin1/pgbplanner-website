@@ -187,15 +187,17 @@ het verantwoordingsvrije bedrag.
   (besluit 4 december 2026, spec sectie 8)
 
 Productgrens bijgewerkt op 4 december 2026: sinds het jaarmodel live staat,
-kun je je pgb-jaar 2027 al in december instellen. Geen scenario's naast
-elkaar, geen toets op het maximumtarief. Werkgeverslasten komen bovenop het
-loon. De CTA belooft niets buiten deze grens.
+kun je je pgb-jaar 2027 al in december instellen. Een uurloon heeft geen
+ingangsdatum (een nieuw tarief geldt voor diensten vanaf dat moment), dus
+de CTA noemt het uurloon niet. Geen scenario's naast elkaar, geen toets op
+het maximumtarief. Werkgeverslasten komen bovenop het loon. De CTA belooft
+niets buiten deze grens.
 
 Copy, goedgekeurd door Jasin op 4 december 2026:
 
 - Kop: Zet je jaar 2027 nu al klaar
 - Tekst: Je kunt je pgb-jaar 2027 nu al instellen in PGB Planner, met het
-  budget van je beschikking, je zorgverleners en hun uurloon. Op 1 januari
+  budget van je beschikking en je zorgverleners. Op 1 januari
   zie je dan meteen per maand wat er uitgaat en waar je eind december
   uitkomt.
 - Knoptekst: Bekijk hoe het werkt
