@@ -58,7 +58,7 @@ const schema = {
         <span class="font-color-secondary">of je uitkomt met je PGB-budget.</span>
       </h1>
       <p class="body-large">
-        Online PGB-software voor budgethouders en budgetbeheerders. <span class="text-bold">PGB Planner</span> rekent je uitgaven en zorgverleners
+        Online <a class="text-link" href="/pgb-administratie-software/">PGB-software</a> voor budgethouders en budgetbeheerders. <span class="text-bold">PGB Planner</span> rekent je uitgaven en zorgverleners
         automatisch door, zodat je op tijd ziet of je op koers ligt en niet voor
         verrassingen komt te staan.
       </p>
@@ -192,7 +192,7 @@ const schema = {
           </div>
         </div>
         <div class="logo-in-wrapper">
-          <img src="/main-logo-v2.svg" alt="" />
+          <img src="/main-logo-v2.svg" alt="PGB Planner" />
         </div>
       </div>
     </section>
@@ -201,7 +201,7 @@ const schema = {
         <div class="section-heading">
           <h2>Zie vooraf of je uitkomt</h2>
           <p class="body-large text-align-center">
-            Met Vooruitblik zie je wat je huidige planning betekent voor de
+            Met <a class="text-link" href="/pgb-administratie-software/">Vooruitblik</a> zie je wat je huidige planning betekent voor de
             rest van het jaar. Probeer andere uren, tarieven of
             werkgeverslasten uit en zie direct of je uitkomt met je budget,
             zonder iets aan je bestaande planning te veranderen.
@@ -314,6 +314,9 @@ const schema = {
             />
           </StepCard>
         </div>
+        <p class="howitworks__more">
+          <a class="text-link" href="/pgb-administratie-software/">Lees meer over PGB Planner</a>
+        </p>
       </div>
     </section>
     <div class="container">
@@ -340,6 +343,25 @@ const schema = {
 
     .hero p {
       max-width: 680px;
+    }
+
+    /* Inline tekstlinks: zelfde tekst en kleur, herkenbaar aan de onderstreping */
+    .text-link {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: var(--color-secondary);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .text-link:hover,
+    .text-link:focus-visible {
+      color: var(--color-secondary);
+    }
+
+    .howitworks__more {
+      margin-top: 1.5rem;
+      text-align: center;
     }
 
     .hero-img-wrapper {

@@ -104,18 +104,58 @@ const faqs = [
       "Je probeert PGB Planner 21 dagen gratis, met alle functies, ook Vooruitblik. Je vult geen betaalgegevens in en de proefperiode stopt automatisch. Wil je daarna verder, dan kost PGB Planner € 20 per maand, inclusief btw. Je kunt maandelijks opzeggen.",
   },
 ];
+
+// Structured data. Prijs en proefperiode volgen de tekst op deze pagina (21 dagen gratis, daarna € 20 per maand incl. btw).
+// FAQPage komt uit dezelfde faqs-array als de zichtbare FAQ, zodat ze niet uit elkaar kunnen lopen.
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? "https://www.pgbplanner.nl").href;
+const jsonLd = JSON.stringify([
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "PGB Planner",
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Web",
+    inLanguage: "nl",
+    url: canonicalUrl,
+    offers: {
+      "@type": "Offer",
+      price: "20.00",
+      priceCurrency: "EUR",
+      description: "21 dagen gratis proberen, geen betaalgegevens nodig. Daarna € 20 per maand, inclusief btw, maandelijks opzegbaar.",
+      url: REGISTRATION_URL,
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        price: "20.00",
+        priceCurrency: "EUR",
+        valueAddedTaxIncluded: true,
+        referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
+      },
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    inLanguage: "nl",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
+]).replace(/</g, "\\u003c");
 ---
 
 <BaseLayout
   title="Kom je uit met je pgb-budget?"
   titleTag="Pgb-administratie software: kom je uit met je budget? | PGB Planner"
-  description="PGB Planner is software voor je pgb-administratie: uren, tarieven, werkgeverslasten en wat er eind december overblijft. 21 dagen gratis, geen betaalgegevens nodig."
+  description="Software voor je pgb-administratie: uren, tarieven, werkgeverslasten en wat er eind december overblijft. 21 dagen gratis, geen betaalgegevens nodig."
   hideHeader={true}
 >
+  <script type="application/ld+json" slot="head" set:html={jsonLd} />
   <div class="pp-topbar section-bg-color">
     <div class="container-large pp-topbar__inner">
       <a class="pp-topbar__logo" href="/" aria-label="PGB Planner home">
-        <img src="/main-logo-v2.svg" alt="" width="303" height="95" />
+        <img src="/main-logo-v2.svg" alt="PGB Planner" width="303" height="95" />
       </a>
       <a class="pp-topbar__link" href={REGISTRATION_URL} data-position="header">Aanmelden</a>
     </div>
@@ -348,7 +388,7 @@ const faqs = [
         </div>
       </div>
       <div class="logo-in-wrapper">
-        <img src="/main-logo-v2.svg" alt="" />
+        <img src="/main-logo-v2.svg" alt="PGB Planner" />
       </div>
     </div>
   </section>
