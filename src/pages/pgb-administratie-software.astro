@@ -69,6 +69,11 @@ const steps = [
 
 const faqs = [
   {
+    question: "Kan ik mijn pgb-jaar 2027 al voorbereiden?",
+    answer:
+      "Ja. Meld je je in december aan, dan kies je zelf of je met 2026 of met 2027 begint. Voor 2027 vul je het budget uit je beschikking in en voeg je je zorgverleners toe. Vul je daarna in Vooruitblik de weekuren in, dan zie je nu al wat er eind december 2027 naar verwachting overblijft.",
+  },
+  {
     question: "Waarom niet mijn eigen spreadsheet?",
     answer:
       "Een spreadsheet die je zelf hebt gemaakt en kent, werkt. Het verschil zit in het vooruitkijken. PGB Planner rekent uit wat er tot december nog aankomt en wat er dan overblijft. Daarvoor vul je je zorgverleners, tarieven en werkgeverslasten één keer in en houd je je uren bij. Wil je weten wat extra uren of een nieuw tarief doen, dan probeer je dat uit zonder formules aan te passen.",
@@ -170,6 +175,11 @@ const jsonLd = JSON.stringify([
         PGB Planner rekent uit wat er eind december van je budget overblijft.
         Daarvoor houd je je zorgverleners, uren en tarieven erin bij.
       </p>
+      <!-- Seizoensregel, sluit aan op de blog-CTA in het beschikkingsartikel. "nu al" klopt tot 1 januari 2027. -->
+      <p class="body-large pp-hero__season">
+        <strong>Zet je jaar 2027 nu al klaar</strong>, met je zorgverleners en
+        het budget uit je beschikking.
+      </p>
       <div class="pp-cta">
         <a class="btn btn-primary" href={REGISTRATION_URL} data-position="hero">Probeer 21 dagen gratis</a>
         <p class="pp-note">
@@ -263,11 +273,6 @@ const jsonLd = JSON.stringify([
   <section class="section-bg-color">
     <div class="container pp-narrow">
       <h2>Een voorbeeld</h2>
-      <!-- 2027-regel: aparte commit. Schuift de release van het jaarmodel, draai die commit terug (terugvalversie zonder jaartal). -->
-      <p>
-        Je kunt je pgb-jaar 2027 al vanaf december instellen, zodat je op
-        1 januari meteen vooruit kunt kijken.
-      </p>
       <p>
         In dit voorbeeld is het 1 januari. Je budget voor het hele jaar is
         € 60.000, uit de Wlz. Drie zorgverleners werken het hele jaar, 52 weken.
@@ -462,6 +467,14 @@ const jsonLd = JSON.stringify([
 
     .pp-hero .body-large {
       max-width: 680px;
+    }
+
+    .pp-hero .pp-hero__season {
+      margin-top: 0.75rem;
+    }
+
+    .pp-hero__season strong {
+      color: var(--color-primary);
     }
 
     /* Knop met notitie: op mobiel volle breedte, tapzone minimaal 44px */
