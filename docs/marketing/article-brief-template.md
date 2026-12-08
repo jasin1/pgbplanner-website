@@ -137,5 +137,7 @@ Spec: docs/marketing/blog-product-cta-spec.md
 
 ## 9. Interne links
 
-- Vanuit dit artikel naar:
-- Naar dit artikel vanuit:
+- Cluster en pijler:
+- Vanuit dit artikel naar (pijler plus 1 of 2 artikelen):
+- Naar dit artikel vanuit (minstens 2 bestaande artikelen), met plek en
+  ankertekst:
