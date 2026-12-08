@@ -19,7 +19,7 @@ const nav: NavItem[] = [
 
 if (await isBlogIndexThresholdMet()) {
   const contactIndex = nav.findIndex((item) => item.label === "Contact");
-  const blogItem: NavItem = { label: "Blog", href: "/blog" };
+  const blogItem: NavItem = { label: "Blog", href: "/blog/" };
   if (contactIndex === -1) {
     nav.push(blogItem);
   } else {
