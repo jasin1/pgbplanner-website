@@ -83,8 +83,9 @@ blog-product-cta-spec.md.
     eerste alinea en in minstens één tussenkop, zonder geforceerde
     herhaling?
 20. Klopt de slug met de brief?
-21. Staan de interne links uit de brief erin, in beide richtingen waar de
-    brief dat vraagt?
+21. Staan de interne links uit de brief erin, met minstens 2 links vanuit
+    bestaande artikelen naar dit artikel, en met beschrijvende ankerteksten
+    die onderling verschillen?
 22. Staat de CTA op het inhoudelijke moment dat de brief noemt, met het
     vervolgprobleem uit de brief, en volgens de CTA-spec?
 23. Zijn titel en meta description aanwezig, en beloven ze niet meer dan de

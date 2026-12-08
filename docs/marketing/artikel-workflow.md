@@ -86,6 +86,30 @@ Door als: goedgekeurd.
 Uitvoerder: Claude Code of Jasin. Frontmatter, slug, interne links in
 beide richtingen, beeld, canonical, CTA op de plek uit de brief.
 
+Vaste stap, interne links (besloten op 8 december 2026). Claude Code doet
+dit bij elk nieuw artikel:
+
+1. Vanuit minstens 2 bestaande artikelen komt een link in de lopende tekst
+   naar het nieuwe artikel. Eén daarvan is de pijler van het cluster.
+2. Het nieuwe artikel linkt in de tekst naar de pijler en naar 1 of 2
+   andere artikelen.
+3. De ankertekst zegt wat de lezer daar vindt en is niet gelijk aan die van
+   een bestaande link naar dezelfde pagina. Geen "lees meer".
+4. Links gaan rechtstreeks naar de eindpagina, met een schuine streep aan
+   het eind.
+
+De links komen uit de brief (sectie 9). Ontbreken ze daar, dan stelt Claude
+Code ze voor en kiest Jasin.
+
+| Cluster | Pijler |
+|---|---|
+| Kom ik uit dit jaar | pgb-tekort-berekenen |
+| Tarieven en werkgeverslasten | werkgeverslasten-pgb-berekenen |
+| Nieuw budgetjaar en beschikking | toekenningsbeschikking-pgb-2027 |
+
+Door als: het publicatierapport noemt de links naar en vanuit het nieuwe
+artikel.
+
 ## Stap 8. Terugkoppelen
 
 Uitvoerder: Jasin. In de artikelenlijst: status op gepubliceerd, URL

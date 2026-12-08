@@ -173,6 +173,12 @@ Regels:
 - geen productvoordeel presenteren alsof het een onafhankelijk feit is;
 - visueel duidelijk onderscheid tussen artikel en aanbod.
 
+Uitzondering, besloten op 8 december 2026: noemt een zin in de lopende tekst
+PGB Planner al als iets wat de schrijver zelf heeft gebouwd, dan mag die zin
+naar de productpagina linken, met `via` zoals in sectie 8. Schrijf geen
+nieuwe zin om een productlink te kunnen plaatsen. Reden: de lezer ziet daar
+al wie er spreekt, en de productpagina krijgt een beschrijvende link.
+
 De CTA onderbreekt de betrouwbaarheid niet; hij markeert juist de overgang van informatie naar aanbod.
 
 ---
