@@ -1,6 +1,6 @@
 # Campagnebrief "Mijn pgb in 2027"
 
-Status: concept (13 december 2026), niveau 0. Niets is gepubliceerd of verstuurd.
+Status: concept (13 december 2026), besluiten van Jasin van 13 december verwerkt. Niveau 0. Niets is gepubliceerd of verstuurd.
 Notion: V1 → Marketing → Campagnebrief Mijn pgb in 2027 (ID 2191).
 Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak 2266).
 
@@ -19,7 +19,7 @@ Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak
 
 ## 2. Wat de recente cijfers zeggen
 
-- Artikelposts 6 t/m 13 december (taak 2252): alleen de twee WLZ-groepen brachten bezoekers en aanmeldingen. "WLZ aanvragen en PGB Budgets" gaf 3,8 aankomsten op /registreer per 100 bezoekers, "WLZ - Wet Langdurige Zorg" 2,3. De andere groepen gaven 0 of 1 bezoeker. Gevolg voor deze brief: de campagneposts gaan naar die twee groepen; de andere groepen sla ik over, tenzij Jasin anders kiest (open beslissing 6).
+- Artikelposts 6 t/m 13 december (taak 2252): alleen de twee WLZ-groepen brachten bezoekers en aanmeldingen. "WLZ aanvragen en PGB Budgets" gaf 3,8 aankomsten op /registreer per 100 bezoekers, "WLZ - Wet Langdurige Zorg" 2,3. De andere groepen gaven 0 of 1 bezoeker. Gevolg voor deze brief: de campagneposts gaan alleen naar die twee groepen, plus de eigen pagina's. Tussen twee posts van mij in die groepen zit minstens een week (besluit 13 december).
 - De route artikel → productpagina → /registreer werkt en de UTM-waarden komen mee tot /registreer (getest 6 december). `src/lib/analytics.ts` zet de eerste UTM-waarden op alle aanmeldknoppen van de site. Daarom linken de posts naar een pagina op pgbplanner.nl, niet direct naar de app.
 - De enquête staat sinds 11 december in 7 groepen. Antwoorden komen nog binnen. Voor 27 december lees ik de antwoorden op woorden die budgethouders zelf gebruiken en pas ik de posts daarop aan.
 - De Vooruitblik rekent sinds 12 december het volgende jaar goed (vanaf 1 januari). De demo-video kan 2027 dus laten zien.
@@ -33,7 +33,7 @@ Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak
 - Bewijs: de rekenhulp (taak 2260) of het rekenvoorbeeld op /pgb-administratie-software.
 - Toon: rustig, rekenend, geen dreiging. Niet "je komt tekort", wel "je weet waar je staat".
 - Kernzin: "Ik wilde in januari al weten of mijn zorg in mijn budget past, niet pas in oktober."
-- Landingspagina: de rekenhulp zodra die live staat; anders het artikel "Beschikking 2027: past je jaar erin?".
+- Landingspagina: op 29 december het artikel "Beschikking 2027: past je jaar erin?". De rekenhulp krijgt een eigen lanceringspost; daarna kan de post van eind januari naar de rekenhulp linken.
 
 ### Ambitie: "Begin 2027 met overzicht"
 
@@ -49,13 +49,14 @@ Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak
 | Datum | Wat | Ingang | Kanaal | Landingspagina | Wie |
 |---|---|---|---|---|---|
 | ma 28 dec | Campagnelink en aanbod live op de website | beide | Website (CTA's, productpagina, FAQ) | n.v.t. | Claude Code bouwt, Jasin zet live |
-| di 29 dec | Mantelzorgerpost vanuit eigen ervaring | probleem | WLZ aanvragen en PGB Budgets, WLZ - Wet Langdurige Zorg | Rekenhulp (of artikel beschikking 2027) | Jasin |
+| di 29 dec | Mantelzorgerpost vanuit eigen ervaring, losse post | probleem | WLZ aanvragen en PGB Budgets, WLZ - Wet Langdurige Zorg | Artikel beschikking 2027 | Jasin |
 | di 5 jan | Hoofdpost met demo-video | ambitie | Beide WLZ-groepen | /pgb-administratie-software | Jasin |
 | wo 6 jan | Hoofdpost delen | ambitie | Facebookpagina PGB Planner, LinkedIn-pagina | /pgb-administratie-software | Jasin |
 | do 7 jan | Reactivatiemail oud-trials, samen met "Reactivatie 12 eerdere trials" | ambitie | E-mail | /opnieuw-starten in de app | Jasin (niveau 3) |
-| vr 8 jan | Januarimail aan de Kit-lijst, met rekenhulp en aanbod | beide, aparte links | E-mail (Kit) | Rekenhulp en /pgb-administratie-software | Jasin |
-| wo 27 jan | Post rond de eerste maand van 2027 | probleem (open beslissing 4) | Beide WLZ-groepen | Rekenhulp of /pgb-administratie-software | Jasin |
-| za 31 jan | Laatste dag aanbod (open beslissing 2) | | | | |
+| vr 8 jan | Januarimail aan de Kit-lijst, met aanbod (en de rekenhulp als die live staat) | beide, aparte links | E-mail (Kit) | /pgb-administratie-software, rekenhulp | Jasin |
+| geen vaste datum | Lancering rekenhulp, eigen post zodra hij klaar is (taak 2263) | probleem | Beide WLZ-groepen | Rekenhulp | Jasin |
+| wo 27 jan | Post rond de eerste maand van 2027 | probleem | Beide WLZ-groepen | Rekenhulp, of artikel beschikking 2027 als de rekenhulp nog niet live is | Jasin |
+| za 31 jan | Laatste dag aanbod | | | | |
 | ma 1 feb | Aanbod van de website halen, terug naar 21 dagen | | Website | | Claude Code bouwt, Jasin zet live |
 
 Voorwaarden voor 28 december:
@@ -63,12 +64,14 @@ Voorwaarden voor 28 december:
 - Herkomst (UTM) opslaan bij aanmelding (taak 2261, 22 december). Zonder dit kan ik trials niet per ingang tellen.
 - Werkwijze nieuwe trials begeleiden staat (taak 2262, 23 december). Het aanbod belooft persoonlijke hulp.
 
+Ritme in de WLZ-groepen: minstens een week tussen twee posts van mij. Met posts op 29 december, 5 januari en 27 januari past de lanceringspost van de rekenhulp op of voor 22 december, tussen 12 en 20 januari, of vanaf 3 februari.
+
 ### Opzet mantelzorgerpost (di 29 dec, probleem)
 
 Het verhaal komt van Jasin zelf; ik verzin geen ervaring. Opbouw:
 1. Een eigen moment: de beschikking voor het nieuwe jaar binnen, en de vraag of de zorg erin past.
 2. Wat ik toen deed (rekenen, lijstjes) en wat ik eruit leerde.
-3. "Ik heb er een rekenhulp voor gemaakt. Gratis, zonder account." Link met UTM.
+3. "Ik heb uitgeschreven hoe je dat uitrekent." Link met UTM naar het artikel "Beschikking 2027: past je jaar erin?". De rekenhulp komt in deze post niet voor; die krijgt een eigen post.
 4. Eén zin over het aanbod: "Wil je het hele jaar bijhouden, dan kun je PGB Planner tot en met 31 januari 45 dagen gratis proberen. Ik help je persoonlijk met inrichten."
 5. Een vraag aan de groep: "Hoe reken jij uit of je uitkomt?"
 
@@ -88,11 +91,13 @@ Het verhaal komt van Jasin zelf; ik verzin geen ervaring. Opbouw:
 >
 > Ik reken dat in een paar minuten uit. Wil je dat ook, dan staat de rekenhulp hier: [link]
 >
+> (Staat de rekenhulp nog niet live: "Hoe ik dat uitreken, staat hier: [link naar artikel]".)
+>
 > Wil je het hele jaar bijhouden: tot en met zaterdag kun je PGB Planner nog 45 dagen gratis proberen.
 
 ## 5. Teksten aanbod (website)
 
-Bestaande CTA's linken naar `https://app.pgbplanner.nl/registreer`. Van 28 december tot en met 31 januari linken ze naar de campagnelink. Hoe die link eruitziet, bepaalt Drip v2 stap 1 (open beslissing 1).
+Bestaande CTA's linken naar `https://app.pgbplanner.nl/registreer`. Van 28 december tot en met 31 januari linken alle aanmeldknoppen op de website naar één campagnelink, zodat iedereen die zich in die periode via de website aanmeldt 45 dagen krijgt (besluit 13 december). Hoe die link eruitziet, bepaalt Drip v2 stap 1.
 
 | Plek | Nu | Tijdens de campagne |
 |---|---|---|
@@ -107,7 +112,7 @@ Na 31 januari gaan alle teksten terug naar 21 dagen (taak op 1 februari).
 
 ## 6. Reactivatiemail oud-trials (concept)
 
-Afspraken: één mail, samen met "Reactivatie 12 eerdere trials" (taak 2216). Pas versturen als Drip v2 stap 1 en de urenregistratie-fixes live zijn. Via Kit, met Kits afmeldlink, alleen aan wie in Kit staat met toestemming. De duur van de herstart is nog open (open beslissing 5).
+Afspraken: één mail, samen met "Reactivatie 12 eerdere trials" (taak 2216). Pas versturen als Drip v2 stap 1 en de urenregistratie-fixes live zijn. Via Kit, met Kits afmeldlink, alleen aan wie in Kit staat met toestemming. Opnieuw starten blijft 21 dagen, via de bestaande pagina /opnieuw-starten; geen wijziging in de app. De mail biedt persoonlijke hulp bij het inrichten aan. Na de evaluatie van 21 maart kijk ik opnieuw naar de duur (besluit 13 december).
 
 Onderwerp: Nieuw jaar, en PGB Planner is verder
 
@@ -115,7 +120,7 @@ Onderwerp: Nieuw jaar, en PGB Planner is verder
 >
 > Je hebt PGB Planner eerder uitgeprobeerd. Sindsdien heb ik veel verbeterd, vooral aan het invoeren van uren, en de Vooruitblik rekent nu ook 2027 door.
 >
-> Omdat er een nieuw budgetjaar begint, kun je één keer opnieuw starten, met 45 dagen om rustig je jaar klaar te zetten. Je oude gegevens staan er nog. Wil je hulp bij het inrichten, antwoord dan op deze mail; dan help ik je persoonlijk.
+> Omdat er een nieuw budgetjaar begint, kun je één keer opnieuw starten, met 21 dagen om rustig je jaar klaar te zetten. Je oude gegevens staan er nog. Ik help je graag persoonlijk met het inrichten: antwoord op deze mail, dan spreken we een kort belletje af of regelen we het per mail.
 >
 > Opnieuw starten: [link naar /opnieuw-starten met UTM]
 >
@@ -123,7 +128,6 @@ Onderwerp: Nieuw jaar, en PGB Planner is verder
 >
 > Jasin
 
-Als Jasin voor 21 dagen kiest: "met 45 dagen" wordt "met 21 dagen".
 
 ## 7. UTM-links
 
@@ -143,12 +147,14 @@ Basis-URL's:
 | 6 jan | Facebookpagina PGB Planner | facebook | social | ambitie-demo-pgb-planner-page | `https://www.pgbplanner.nl/pgb-administratie-software/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=ambitie-demo-pgb-planner-page` |
 | 6 jan | LinkedIn-pagina | linkedin | social | ambitie-demo-linkedin-page | `https://www.pgbplanner.nl/pgb-administratie-software/?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=ambitie-demo-linkedin-page` |
 | 7 jan | Reactivatiemail | email | email | reactivatie-oud-trials | `https://app.pgbplanner.nl/opnieuw-starten?utm_source=email&utm_medium=email&utm_campaign=2026-12-mijn-pgb-2027&utm_content=reactivatie-oud-trials` |
-| 8 jan | Kit-lijst, link rekenhulp | email | email | probleem-januari-kit-lijst | Rekenhulp-URL + `?utm_source=email&utm_medium=email&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-januari-kit-lijst` |
+| 8 jan | Kit-lijst, link rekenhulp (alleen als die live staat) | email | email | probleem-januari-kit-lijst | Rekenhulp-URL + `?utm_source=email&utm_medium=email&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-januari-kit-lijst` |
 | 8 jan | Kit-lijst, link productpagina | email | email | ambitie-januari-kit-lijst | `https://www.pgbplanner.nl/pgb-administratie-software/?utm_source=email&utm_medium=email&utm_campaign=2026-12-mijn-pgb-2027&utm_content=ambitie-januari-kit-lijst` |
+| lancering rekenhulp | WLZ aanvragen en PGB Budgets | facebook | social | probleem-rekenhulp-wlz-aanvragen-pgb-budgets | Rekenhulp-URL + `?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-rekenhulp-wlz-aanvragen-pgb-budgets` |
+| lancering rekenhulp | WLZ - Wet Langdurige Zorg | facebook | social | probleem-rekenhulp-wlz-wet-langdurige-zorg | Rekenhulp-URL + `?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-rekenhulp-wlz-wet-langdurige-zorg` |
 | 27 jan | WLZ aanvragen en PGB Budgets | facebook | social | probleem-declaratie-wlz-aanvragen-pgb-budgets | Rekenhulp-URL + `?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-declaratie-wlz-aanvragen-pgb-budgets` |
 | 27 jan | WLZ - Wet Langdurige Zorg | facebook | social | probleem-declaratie-wlz-wet-langdurige-zorg | Rekenhulp-URL + `?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-declaratie-wlz-wet-langdurige-zorg` |
 
-Staat de rekenhulp op 29 december live, dan vervangt de rekenhulp-URL het artikel in de eerste twee regels. De `utm_content` blijft gelijk. Eigen testbezoeken met `utm_content=test-mijn-pgb-2027`; die tel ik niet mee. Elke link één keer openen in een incognitovenster voor plaatsing (werkwijze utm-conventions).
+De mantelzorgerpost van 29 december linkt naar het artikel, ook als de rekenhulp dan al live staat. Ook als de rekenhulp pas na 31 januari lanceert, blijft de campagnenaam `2026-12-mijn-pgb-2027`, zodat hij in dezelfde reeks meetelt. Staat de rekenhulp op 27 januari nog niet live, dan linkt die post naar het artikel, met dezelfde `utm_content`. Eigen testbezoeken met `utm_content=test-mijn-pgb-2027`; die tel ik niet mee. Elke link één keer openen in een incognitovenster voor plaatsing (werkwijze utm-conventions).
 
 Website-bezoekers zonder campagnelink (Google, direct) die via de site-CTA's starten, krijgen ook 45 dagen. In de scorecard tellen ze als bron "website".
 
@@ -171,12 +177,12 @@ Bron per trial: de UTM-waarden die bij de aanmelding in Supabase staan (taak 226
 
 Beslisregels voor 21 maart staan in taak 2194 en worden hier niet herhaald.
 
-## 9. Open beslissingen voor Jasin
+## 9. Besluiten Jasin (13 december 2026)
 
-1. Wie krijgt 45 dagen? Advies: elke aanmelding via een aanmeldknop op de website tussen 28 december en 31 januari, via één vaste campagnelink die Drip v2 stap 1 bouwt. Eén regel, en het aanbod op de site klopt dan voor iedereen.
-2. Tot wanneer geldt het aanbod? Advies: tot en met zaterdag 31 januari. Wie dan start, loopt tot 17 maart; dat past bij de evaluatie op 21 maart.
-3. Mantelzorgerpost en lancering van de rekenhulp (taak 2263, 29 december) samen in één post per groep? Advies: ja, één post. Twee posts in dezelfde groep binnen een paar dagen werkt tegen me.
-4. Post eind januari: ingang probleem of ambitie? Advies: probleem, omdat "past de rest van het jaar nog" bij dat moment hoort.
-5. Oud-trials: 21 of 45 dagen bij opnieuw starten? Advies: 45 dagen, gelijk aan het campagneaanbod, zodat de mail één boodschap heeft. Dit raakt de app (/opnieuw-starten) en hoort dan bij Drip v2 stap 1.
-6. Alleen de twee WLZ-groepen, of ook de andere groepen? Advies: alleen de twee WLZ-groepen plus de eigen pagina's. De andere groepen gaven in december 0 of 1 bezoeker.
-7. Januarimail aan de Kit-lijst onderdeel van de campagne (8 januari)? Advies: ja, met aparte links per ingang.
+1. 45 dagen voor elke aanmelding via een aanmeldknop op de website van 28 december tot en met 31 januari, via één campagnelink die Drip v2 stap 1 bouwt.
+2. Het aanbod loopt tot en met zaterdag 31 januari.
+3. De mantelzorgerpost van 29 december staat los. De lancering van de rekenhulp krijgt een eigen post zodra hij klaar is, zonder vaste datum.
+4. De post eind januari gebruikt de ingang probleem.
+5. Oud-trials starten opnieuw met 21 dagen, zonder wijziging in de app. De reactivatiemail biedt persoonlijke hulp aan. Na de evaluatie van 21 maart opnieuw bekijken.
+6. Alleen de twee WLZ-groepen plus de eigen pagina's, met minstens een week tussen twee posts van mij in die groepen.
+7. De januarimail aan de Kit-lijst hoort bij de campagne, met aparte links per ingang.
