@@ -4,6 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import MinimalHeader from "../components/MinimalHeader.astro";
 import MinimalFooter from "../components/MinimalFooter.astro";
+import CampaignSwitch from "../components/CampaignSwitch.astro";
 
 const {
   title = "PGB Planner",
@@ -45,6 +46,7 @@ if (pathname === "/") {
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
+    <CampaignSwitch />
 
     <!-- SEO: Title & Description -->
     <title>{documentTitle}</title>
@@ -117,8 +119,10 @@ if (pathname === "/") {
         bindBlogCtaTracking,
         observeInlineCtaImpression,
       } from "../lib/analytics";
+      import { applyCampaignToRegistrationLinks } from "../lib/campaign";
 
       ensureFirstTouch();
+      applyCampaignToRegistrationLinks();
       applyUtmsToRegistrationLinks();
       initPostHog();
       bindRegistrationCtaTracking();

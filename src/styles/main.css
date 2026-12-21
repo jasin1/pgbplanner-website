@@ -1018,3 +1018,16 @@ section[id] {
   opacity: 1;
 }
 
+
+/*--------- Campagne "Mijn pgb in 2027" (src/lib/campaign.ts) -----------*/
+/* Zonder html[data-campaign] (standaard, ook zonder JavaScript) geen campagnetekst. */
+html:not([data-campaign="pgb45"]) [data-campaign-show],
+html[data-campaign="pgb45"] [data-campaign-hide] {
+  display: none !important;
+}
+
+.campaign-offer {
+  margin-top: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}

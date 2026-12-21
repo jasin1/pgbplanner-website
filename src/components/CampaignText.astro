@@ -1,0 +1,12 @@
+---
+// Tekst die tijdens de campagne anders is. Beide staan in de HTML; CSS in main.css
+// toont er één, op basis van html[data-campaign] (zie src/lib/campaign.ts).
+interface Props {
+  campaign: string;
+  standard: string;
+}
+
+const { campaign, standard } = Astro.props;
+---
+
+<span data-campaign-show>{campaign}</span><span data-campaign-hide>{standard}</span>

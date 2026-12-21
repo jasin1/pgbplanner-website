@@ -1,0 +1,13 @@
+---
+// Aanbodregel onder de aanmeldknop, alleen zichtbaar tijdens de campagne
+// (campagnebrief sectie 5). Zelfde tekst staat in src/content/cta/sticky.md (campaignText).
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<p class:list={["campaign-offer", className]} data-campaign-show>
+  Tot en met 31 januari: 45 dagen gratis, en ik help je persoonlijk met inrichten.
+</p>

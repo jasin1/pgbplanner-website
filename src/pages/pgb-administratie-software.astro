@@ -5,6 +5,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import StepCard from "../components/StepCard.astro";
 import FaqItem from "../components/FaqItem.astro";
 import CheckIcon from "../components/CheckIcon.astro";
+import CampaignText from "../components/CampaignText.astro";
+import CampaignOffer from "../components/CampaignOffer.astro";
 
 // Productpagina voor de zoekterm "pgb administratie software".
 // Opbouw: docs/marketing/productpagina-analyse-2026-11-20.md, besluiten 23 nov 2026.
@@ -67,7 +69,9 @@ const steps = [
   },
 ];
 
-const faqs = [
+// campaignQuestion/campaignAnswer: zichtbaar tijdens de campagne (src/lib/campaign.ts).
+// FAQPage hieronder gebruikt altijd question/answer, de tekst die na de campagne blijft.
+const faqs: Array<{ question: string; answer: string; campaignQuestion?: string; campaignAnswer?: string }> = [
   {
     question: "Kan ik mijn pgb-jaar 2027 al voorbereiden?",
     answer:
@@ -107,6 +111,9 @@ const faqs = [
     question: "Wat gebeurt er na de 21 dagen?",
     answer:
       "Je probeert PGB Planner 21 dagen gratis, met alle functies, ook Vooruitblik. Je vult geen betaalgegevens in en de proefperiode stopt automatisch. Wil je daarna verder, dan kost PGB Planner € 20 per maand, inclusief btw. Je kunt maandelijks opzeggen.",
+    campaignQuestion: "Wat gebeurt er na de 45 dagen?",
+    campaignAnswer:
+      "Tot en met 31 januari probeer je PGB Planner 45 dagen gratis, met alle functies, ook Vooruitblik. Wil je hulp bij het inrichten, dan help ik je persoonlijk. Je vult geen betaalgegevens in en de proefperiode stopt automatisch. Wil je daarna verder, dan kost PGB Planner € 20 per maand, inclusief btw. Je kunt maandelijks opzeggen.",
   },
 ];
 
@@ -181,7 +188,8 @@ const jsonLd = JSON.stringify([
         het budget uit je beschikking.
       </p>
       <div class="pp-cta">
-        <a class="btn btn-primary" href={REGISTRATION_URL} data-position="hero">Probeer 21 dagen gratis</a>
+        <a class="btn btn-primary" href={REGISTRATION_URL} data-position="hero"><CampaignText campaign="Probeer 45 dagen gratis" standard="Probeer 21 dagen gratis" /></a>
+        <CampaignOffer />
         <p class="pp-note">
           Geen betaalgegevens nodig. Daarna € 20 per maand, maandelijks opzegbaar.
         </p>
@@ -326,7 +334,7 @@ const jsonLd = JSON.stringify([
       </div>
       <div class="pp-cta">
         <a class="btn btn-primary" href={REGISTRATION_URL} data-position="video">Probeer het met je eigen budget</a>
-        <p class="pp-note">21 dagen gratis. Geen betaalgegevens nodig.</p>
+        <p class="pp-note"><CampaignText campaign="45 dagen gratis" standard="21 dagen gratis" />. Geen betaalgegevens nodig.</p>
       </div>
     </div>
   </section>
@@ -370,7 +378,14 @@ const jsonLd = JSON.stringify([
     <div class="container pp-narrow">
       <h2>Veelgestelde vragen</h2>
       <div class="pp-faq">
-        {faqs.map((item) => <FaqItem question={item.question} answer={item.answer} />)}
+        {faqs.map((item) => (
+          <FaqItem
+            question={item.question}
+            answer={item.answer}
+            campaignQuestion={item.campaignQuestion}
+            campaignAnswer={item.campaignAnswer}
+          />
+        ))}
       </div>
     </div>
   </section>
@@ -385,12 +400,13 @@ const jsonLd = JSON.stringify([
           Met Vooruitblik weet je op tijd waar je staat.
         </p>
         <p class="txt-w-60ch">
-          21 dagen gratis proberen. Geen betaalgegevens nodig. Daarna € 20 per
+          <CampaignText campaign="45 dagen gratis proberen" standard="21 dagen gratis proberen" />. Geen betaalgegevens nodig. Daarna € 20 per
           maand, maandelijks opzegbaar.
         </p>
         <div class="btn-one-wrapper">
-          <a class="btn btn-primary" href={REGISTRATION_URL} data-position="bottom">Probeer 21 dagen gratis</a>
+          <a class="btn btn-primary" href={REGISTRATION_URL} data-position="bottom"><CampaignText campaign="Probeer 45 dagen gratis" standard="Probeer 21 dagen gratis" /></a>
         </div>
+        <CampaignOffer />
       </div>
       <div class="logo-in-wrapper">
         <img src="/main-logo-v2.svg" alt="PGB Planner" />
@@ -494,6 +510,10 @@ const jsonLd = JSON.stringify([
       text-align: center;
       font-size: 1.125rem;
       white-space: normal;
+    }
+
+    .pp-cta :global(.campaign-offer) {
+      text-align: center;
     }
 
     .pp-note {

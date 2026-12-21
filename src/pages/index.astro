@@ -14,6 +14,8 @@ import SignupSection from "../components/SignupSection.astro";
 import FaqSection from "../components/FaqSection.astro";
 import LatestArticlesSection from "../components/blog/LatestArticlesSection.astro";
 import CalendarIcon from "../components/CalendarIcon.astro";
+import CampaignText from "../components/CampaignText.astro";
+import CampaignOffer from "../components/CampaignOffer.astro";
 
 const dankje = Astro.url.searchParams.get("dankje") === "1";
 
@@ -63,9 +65,10 @@ const schema = {
         verrassingen komt te staan.
       </p>
       <div class="buttons-wrapper">
-        <a href="https://app.pgbplanner.nl/registreer" class="btn btn-primary" data-position="hero">Probeer 21 dagen gratis</a>
+        <a href="https://app.pgbplanner.nl/registreer" class="btn btn-primary" data-position="hero"><CampaignText campaign="Probeer 45 dagen gratis" standard="Probeer 21 dagen gratis" /></a>
         <a href="#contact" class="btn btn-secondary">Blijf op de hoogte</a>
       </div>
+      <CampaignOffer />
       <p class="hero-price-line">Daarna €20 per maand · Maandelijks opzegbaar</p>
       <div class="hero-img-wrapper">
         <picture>
@@ -182,14 +185,15 @@ const schema = {
           <h2>Wil je weten of je uitkomt met je budget?</h2>
           <p class="txt-w-60ch">
             Je voegt je budget en zorgverleners toe, en ziet binnen een paar
-            minuten of je op koers ligt. 21 dagen gratis, geen
+            minuten of je op koers ligt. <CampaignText campaign="45 dagen gratis" standard="21 dagen gratis" />, geen
             betaalgegevens, geen verplichtingen.
           </p>
           <div class="btn-one-wrapper">
             <a class="btn btn-primary cta-desktop" href="https://app.pgbplanner.nl/registreer" data-position="section"
-              >Probeer 21 dagen gratis</a
+              ><CampaignText campaign="Probeer 45 dagen gratis" standard="Probeer 21 dagen gratis" /></a
             >
           </div>
+          <CampaignOffer />
         </div>
         <div class="logo-in-wrapper">
           <img src="/main-logo-v2.svg" alt="PGB Planner" />
@@ -270,7 +274,7 @@ const schema = {
         </div>
         <div class="btn-one-wrapper flex-align-center">
           <a class="btn btn-primary cta-desktop" href="https://app.pgbplanner.nl/registreer" data-position="section"
-            >Probeer 21 dagen gratis
+            ><CampaignText campaign="Probeer 45 dagen gratis" standard="Probeer 21 dagen gratis" />
           </a>
         </div>
       </div>

@@ -1,19 +1,22 @@
 ---
 import { getEntry } from "astro:content";
+import CampaignText from "../CampaignText.astro";
 
 const cta = await getEntry("cta", "sticky");
 if (!cta) {
   throw new Error("Sticky CTA data missing: src/content/cta/sticky.md not found");
 }
 
-const { text, buttonText, destination } = cta.data;
+const { text, buttonText, campaignText, campaignButtonText, destination } = cta.data;
 ---
 
 <div class="sticky-cta" data-visible="false">
   <div class="sticky-cta__inner">
-    <p class="sticky-cta__text font-bold">{text}</p>
+    <p class="sticky-cta__text font-bold">
+      {campaignText ? <CampaignText campaign={campaignText} standard={text} /> : text}
+    </p>
     <a class="btn btn-primary sticky-cta__button" href={destination} data-position="sticky">
-      {buttonText}
+      {campaignButtonText ? <CampaignText campaign={campaignButtonText} standard={buttonText} /> : buttonText}
     </a>
   </div>
 </div>
