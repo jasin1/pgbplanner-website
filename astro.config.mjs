@@ -13,6 +13,7 @@ const excludedFromSitemap = [
   '/enquete/bedankt/',
   '/enquete-gestopt/',
   '/enquete-gestopt/bedankt/',
+  '/registreer/', // korte link (video) die doorstuurt naar de app
 ];
 
 export default defineConfig({
