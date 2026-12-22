@@ -7,6 +7,8 @@ const blog = defineCollection({
     titleTag: z.string().optional(),
     description: z.string().min(1),
     pubDate: z.coerce.date(),
+    // Only set this when the content really changed: it is shown to readers, search engines and in the sitemap.
+    updatedDate: z.coerce.date().optional(),
     draft: z.boolean().default(true),
     heroAlt: z.string().optional(),
     image: z.string().optional(),

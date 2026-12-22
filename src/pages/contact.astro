@@ -1,0 +1,17 @@
+---
+export const prerender = true;
+
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SignupSection from "../components/SignupSection.astro";
+---
+
+<BaseLayout
+  title="Contact | PGB Planner"
+  description="Heb je een vraag over PGB Planner of een aanvulling op een artikel? Stuur een bericht via het contactformulier."
+>
+  <SignupSection
+    heading="Stuur me een bericht"
+    intro="Heb je een vraag of een aanvulling? Ik lees alles zelf."
+    headingLevel="h1"
+  />
+</BaseLayout>

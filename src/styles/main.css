@@ -105,9 +105,9 @@ li {
   font-size: 1rem;
 }
 
+/* Geen aspect-ratio hier: die schakelt width/height op <img> uit, en dan verspringt de pagina bij laat laden. */
 img {
   display: block;
-  aspect-ratio: auto;
   width: 100%;
   height: auto;
   overflow: hidden;
@@ -801,6 +801,46 @@ section[id] {
 
 .article-content .callout--calc {
   font-variant-numeric: tabular-nums;
+}
+
+/* Rustige regel boven de bronnenlijst en onder een tabel met officiële cijfers */
+.article-content .article-note {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+.article-content table + .article-note {
+  margin-top: 0.75rem;
+}
+
+/* Tabel: cijfers per jaar naast elkaar, past op een telefoon */
+.article-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.article-content th,
+.article-content td {
+  padding: 0.625rem 0.5rem;
+  border-bottom: 1px solid var(--color-border-soft);
+  text-align: left;
+  vertical-align: top;
+}
+
+.article-content th {
+  color: var(--color-black);
+}
+
+.article-content :is(th, td):not(:first-child) {
+  text-align: right;
+}
+
+.article-content td:not(:first-child) {
+  white-space: nowrap;
 }
 
 /* Product-CTA-blok: visueel duidelijk gescheiden van redactionele tekst */

@@ -457,6 +457,14 @@ Bronvermeldingen staan in voetnoten of in een bronnenlijst onderaan het artikel,
 
 Een tekst die om de paar zinnen naar een Staatscourantnummer of een SVB-pagina verwijst leest zwaar en wordt daar niet betrouwbaarder van. De zorgvuldigheid zit erin dat de bron bestaat, klopt en vindbaar is, niet in de zichtbaarheid ervan tijdens het lezen.
 
+Vaste regels voor elk artikel (besluit Jasin, 22 december 2026):
+
+- **Bronnenlijst.** Elk artikel eindigt met `## Bronnen` en direct daaronder `<ul class="bronnen">`. De vaste regel over onafhankelijkheid en contact komt dan vanzelf boven de lijst. Zet die tekst nooit zelf in een artikel. Ontbreekt de lijst, dan geeft de build een waarschuwing.
+- **Onder een tabel met officiële cijfers.** Zet direct onder de tabel `<TableSource />` met de juiste bron voor die tabel. Dit is de enige uitzondering op bronnen onderaan. De vaste zin is: "Bron: Staatscourant 2026, nr. 20796. Je eigen beschikking gaat altijd voor." Bij werkgeverslasten: "Bron: SVB. Je eigen zorgovereenkomst bepaalt welk percentage geldt." Een tabel met alleen een rekenvoorbeeld krijgt geen bronregel.
+- **Rustig houden.** Geen sterretjes, geen extra waarschuwingsblokken, en niet in de tekst herhalen wat deze regels al zeggen.
+- **Links controleren.** Open voor publicatie elke bronlink. Hij moet rechtstreeks naar de juiste pagina gaan, niet via een doorverwijzing of naar een algemene pagina.
+- **Datum.** `updatedDate` verandert alleen als de inhoud van het artikel echt is veranderd, niet bij een aangepaste link of vaste regel.
+
 ---
 
 ## Situatiespecifiek schrijven

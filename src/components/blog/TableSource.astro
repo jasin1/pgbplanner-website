@@ -1,0 +1,16 @@
+---
+// Bronregel direct onder een tabel met officiële cijfers.
+// Zonder `note` staat er de vaste zin over de beschikking.
+type Props = {
+  sources: { label: string; href: string }[];
+  note?: string;
+};
+
+const { sources, note = "Je eigen beschikking gaat altijd voor." } = Astro.props;
+---
+
+<p class="article-note">
+  Bron: {sources.map(({ label, href }, i) => (
+    <Fragment>{i > 0 && " en "}<a href={href} target="_blank" rel="noopener">{label}</a></Fragment>
+  ))}. {note}
+</p>
