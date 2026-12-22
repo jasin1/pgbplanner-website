@@ -1,6 +1,7 @@
 ---
 import ArrowDown from '../components/ArrowDown.astro';
 import CampaignText from './CampaignText.astro';
+import ContactLinkText from './ContactLinkText.astro';
 // campaignQuestion/campaignAnswer: optionele tekst tijdens de campagne (src/lib/campaign.ts).
 const { question, answer, campaignQuestion, campaignAnswer } = Astro.props;
 ---
@@ -12,7 +13,7 @@ const { question, answer, campaignQuestion, campaignAnswer } = Astro.props;
   <div class="faq-content">
     {campaignAnswer ? (
       <>
-        <p data-campaign-show>{campaignAnswer}</p>
+        <p data-campaign-show><ContactLinkText text={campaignAnswer} /></p>
         <p data-campaign-hide>{answer}</p>
       </>
     ) : (

@@ -1031,3 +1031,8 @@ html[data-campaign="pgb45"] [data-campaign-hide] {
   font-weight: 600;
   color: var(--color-primary);
 }
+
+.contact-text-link {
+  color: inherit;
+  text-decoration: underline;
+}

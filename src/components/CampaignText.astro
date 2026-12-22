@@ -1,4 +1,5 @@
 ---
+import ContactLinkText from "./ContactLinkText.astro";
 // Tekst die tijdens de campagne anders is. Beide staan in de HTML; CSS in main.css
 // toont er één, op basis van html[data-campaign] (zie src/lib/campaign.ts).
 interface Props {
@@ -9,4 +10,4 @@ interface Props {
 const { campaign, standard } = Astro.props;
 ---
 
-<span data-campaign-show>{campaign}</span><span data-campaign-hide>{standard}</span>
+<span data-campaign-show><ContactLinkText text={campaign} /></span><span data-campaign-hide>{standard}</span>

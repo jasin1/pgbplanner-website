@@ -1,0 +1,13 @@
+---
+// Zet "Stuur me een bericht" in een tekst om in een link naar het contactformulier op de
+// homepage. De tekst zelf blijft platte tekst, zodat die ook in JSON-LD en content past.
+interface Props {
+  text: string;
+}
+
+const CONTACT_PHRASE = "Stuur me een bericht";
+const { text } = Astro.props;
+const start = text.indexOf(CONTACT_PHRASE);
+---
+
+{start === -1 ? text : <Fragment>{text.slice(0, start)}<a class="contact-text-link" href="/#contact">{CONTACT_PHRASE}</a>{text.slice(start + CONTACT_PHRASE.length)}</Fragment>}
