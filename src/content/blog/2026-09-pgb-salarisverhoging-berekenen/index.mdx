@@ -12,6 +12,7 @@ teaser: "Je wilt je zorgverlener meer betalen, en dat gun je haar ook. Zo reken 
 ---
 
 import ProductCta from '../../../components/blog/ProductCta.astro';
+import TableSource from '../../../components/blog/TableSource.astro';
 
 ![Twee vrouwen in gesprek aan de keukentafel, met papieren en een notitieblok voor zich](./hero.jpg)
 
@@ -29,6 +30,13 @@ De maximumtarieven voor een pgb uit de Wlz gaan per 1 januari 2027 met 3,58 proc
 | Niet-professionele zorgverlener, maximaal per uur | € 26,98 | € 27,95 |
 | Professionele zorgverlener, maximaal per uur | € 84,99 | € 88,03 |
 | Professionele zorgverlener, maximaal per dagdeel | € 78,24 | € 81,12 |
+
+<TableSource
+  sources={[
+    { label: "Staatscourant 2026, nr. 20796", href: "https://zoek.officielebekendmakingen.nl/stcrt-2026-20796.html" },
+    { label: "Staatscourant 2025, nr. 19564", href: "https://zoek.officielebekendmakingen.nl/stcrt-2025-19564.html" },
+  ]}
+/>
 
 De tarieven zijn brutobedragen, met vakantiegeld erin.
 
@@ -149,7 +157,7 @@ Je wilt je zorgverlener meer betalen. Dat mag, en nu weet je ongeveer wat het je
     <span>SVB, over de percentages werkgeverslasten in 2027.</span>
   </li>
   <li>
-    <a href="https://www.vgz-zorgkantoren.nl/clienten/pgb/maximumtarief" target="_blank" rel="noopener">Maximumtarief</a>
+    <a href="https://www.vgz-zorgkantoren.nl/clienten/pgb/tarieven-en-vergoedingen" target="_blank" rel="noopener">Tarieven en vergoedingen</a>
     <span>VGZ Zorgkantoren, over het maximumtarief en de schriftelijke toelichting bij een verhoging boven de indexatie.</span>
   </li>
   <li>
@@ -165,12 +173,8 @@ Je wilt je zorgverlener meer betalen. Dat mag, en nu weet je ongeveer wat het je
     <span>over werkgeverslasten bij een arbeidsovereenkomst.</span>
   </li>
   <li>
-    <a href="https://www.rijksoverheid.nl/onderwerpen/persoonsgebonden-budget-pgb/gelijke-rechten-voor-pgb-zorgverleners" target="_blank" rel="noopener">Gelijke rechten voor pgb-zorgverleners</a>
+    <a href="https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/persoonsgebonden-budget-pgb/gelijke-rechten-voor-pgb-zorgverleners" target="_blank" rel="noopener">Sociale zekerheid voor alle pgb-zorgverleners met een arbeidsovereenkomst</a>
     <span>Rijksoverheid, over de wijziging van werkgeverslasten per 1 januari 2026.</span>
-  </li>
-  <li>
-    <a href="https://www.vgz-zorgkantoren.nl/consumenten/pgb/pgb-portaal/pgb-portaal-tips-voor-het-nieuwe-jaar" target="_blank" rel="noopener">PGB Portaal, tips voor het nieuwe jaar</a>
-    <span>VGZ Zorgkantoren, over het doorgeven van een tariefwijziging.</span>
   </li>
   <li>
     <a href="https://www.cz-zorgkantoor.nl/nieuws-consument/nieuwe-pgb-tarieven-voor-2027-bekend" target="_blank" rel="noopener">Nieuwe pgb-tarieven voor 2027 bekend</a>
@@ -181,7 +185,7 @@ Je wilt je zorgverlener meer betalen. Dat mag, en nu weet je ongeveer wat het je
     <span>VGZ Zorgkantoren, met de toelichting over de toekenningsbeschikking in december.</span>
   </li>
   <li>
-    <a href="https://www.vgz-zorgkantoren.nl/consumenten/pgb/pgb-aanvragen/zorgovereenkomst-en-zorgbeschrijving/zorgovereenkomst-wijzigen" target="_blank" rel="noopener">Zorgovereenkomst wijzigen</a>
+    <a href="https://www.vgz-zorgkantoren.nl/clienten/pgb/zorgovereenkomst-en-zorgbeschrijving/wijzigen" target="_blank" rel="noopener">Zorgovereenkomst wijzigen</a>
     <span>VGZ Zorgkantoren.</span>
   </li>
   <li>

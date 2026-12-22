@@ -12,6 +12,7 @@ teaser: "Sinds januari gaat er ongeveer 20 procent extra van je budget af voor z
 ---
 
 import ProductCta from '../../../components/blog/ProductCta.astro';
+import TableSource from '../../../components/blog/TableSource.astro';
 
 ![Keukentafel met papieren, een rekenmachine en een notitieboek](./hero.jpg)
 
@@ -31,12 +32,17 @@ Je rekent niet verkeerd. Tot en met 2025 was jouw berekening precies goed. Sinds
 
 **In het kort**
 
-Sinds 1 januari 2026 betaal je werkgeverslasten voor zorgverleners die je met een arbeidsovereenkomst in dienst hebt en die drie dagen per week of minder werken. Dat is ongeveer 20 procent bovenop het brutoloon, en het gaat van je pgb af. De SVB rekent met een laag en een hoog percentage; welk van de twee voor jou geldt, hangt af van de afspraken in je zorgovereenkomst.
+Sinds 1 januari 2026 betaal je werkgeverslasten voor zorgverleners die je met een arbeidsovereenkomst in dienst hebt en die drie dagen per week of minder werken. Dat is ongeveer 20 procent bovenop het brutoloon, en het gaat van je pgb af. De SVB rekent met een laag en een hoog percentage.
 
 | Werkgeverslasten | 2026 | 2027 |
 |---|---|---|
 | Laag percentage | 17,54% | 18,30% |
 | Hoog percentage | 22,54% | 23,30% |
+
+<TableSource
+  sources={[{ label: "SVB", href: "https://www.svb.nl/nl/pgb/zorgovereenkomsten/belangrijke-informatie-per-zorgovereenkomst" }]}
+  note="Je eigen zorgovereenkomst bepaalt welk percentage geldt."
+/>
 
 Bij de Wlz is er compensatie voor 2026 en 2027, maar alleen voor zorgverleners die je op 31 december 2025 al in dienst had. Voor de andere wetten staat het verderop.
 
@@ -183,15 +189,15 @@ Daarom heb ik uiteindelijk PGB Planner gebouwd: om [vooruit te kijken of je budg
 
 ---
 
-**Bronnen**
+## Bronnen
 
 <ul class="bronnen">
   <li>
-    <a href="https://zoek.officielebekendmakingen.nl/stcrt-2026-19766" target="_blank" rel="noopener">Staatscourant 2026, nr. 19766</a>
+    <a href="https://zoek.officielebekendmakingen.nl/stcrt-2026-19766.html" target="_blank" rel="noopener">Staatscourant 2026, nr. 19766</a>
     <span>wijziging van de Regeling langdurige zorg in verband met de Regeling dienstverlening aan huis, 29 mei 2026, inclusief toelichting.</span>
   </li>
   <li>
-    <a href="https://zoek.officielebekendmakingen.nl/stcrt-2026-25254" target="_blank" rel="noopener">Staatscourant 2026, nr. 25254</a>
+    <a href="https://zoek.officielebekendmakingen.nl/stcrt-2026-25254.html" target="_blank" rel="noopener">Staatscourant 2026, nr. 25254</a>
     <span>Beleidsregel compensatie Zvw-budgethouders, 15 juli 2026.</span>
   </li>
   <li>

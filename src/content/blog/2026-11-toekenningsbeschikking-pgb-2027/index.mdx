@@ -12,6 +12,10 @@ teaser: "Je beschikking voor 2027 is er al, of komt binnenkort. Zo reken je uit 
 ---
 
 import ProductCta from '../../../components/blog/ProductCta.astro';
+import TableSource from '../../../components/blog/TableSource.astro';
+
+export const stcrt2027 = { label: "Staatscourant 2026, nr. 20796", href: "https://zoek.officielebekendmakingen.nl/stcrt-2026-20796.html" };
+export const stcrt2026 = { label: "Staatscourant 2025, nr. 19564", href: "https://zoek.officielebekendmakingen.nl/stcrt-2025-19564.html" };
 
 ![Een vrouw aan een houten tafel leest een vel papier, met een notitieblok, een rekenmachine en een laptop voor zich](./hero.jpg)
 
@@ -31,6 +35,8 @@ Je pgb-budget uit de Wlz gaat in 2027 met 3,58 procent omhoog, als er niets vera
 | Toeslag als je in een kleinschalig wooninitiatief woont, per jaar | € 5.961 | € 6.174 |
 | Extra toeslag in een wooninitiatief bij VV 4 t/m 8, per jaar | € 5.345 | € 5.536 |
 
+<TableSource sources={[stcrt2027, stcrt2026]} />
+
 </aside>
 
 Misschien heb je je beschikking voor 2027 al, of komt hij binnenkort. Het bedrag lezen is zo gebeurd. De vraag erachter kost meer moeite: past het jaar dat je gepland hebt, met je zorgverleners en hun uren, binnen dit budget? En als het past, hoeveel ruimte blijft er dan over?
@@ -45,7 +51,7 @@ Heb je voor 2027 al [een hoger tarief doorgegeven](/blog/pgb-salarisverhoging-be
 
 ## Hoeveel pgb-budget hoort er in 2027 bij je zorgprofiel?
 
-De overheid stelt per zorgprofiel een bedrag per jaar vast. Dat zijn maximumbedragen: je eigen beschikking bepaalt welk budget je krijgt.
+De overheid stelt per zorgprofiel een maximumbedrag per jaar vast.
 
 Bij verpleging en verzorging (VV) is er één bedrag per zorgprofiel:
 
@@ -57,6 +63,8 @@ Bij verpleging en verzorging (VV) is er één bedrag per zorgprofiel:
 | VV 7 | € 89.897 |
 | VV 8 | € 107.290 |
 
+<TableSource sources={[stcrt2027]} />
+
 Bij een verstandelijke beperking (VG) maakt het uit of er begeleiding in een groep bij hoort, zoals dagbesteding:
 
 | Zorgprofiel, maximaal in 2027 per jaar | Zonder begeleiding in een groep | Met begeleiding in een groep |
@@ -67,6 +75,8 @@ Bij een verstandelijke beperking (VG) maakt het uit of er begeleiding in een gro
 | VG 6 | € 55.841 | € 87.995 |
 | VG 7 | € 80.919 | € 116.812 |
 | VG 8 | € 74.537 | € 102.950 |
+
+<TableSource sources={[stcrt2027]} />
 
 In de bedragen met begeleiding in een groep zit ook het vervoer. Zonder vervoer ligt het maximum ruim 2.200 euro lager. De andere zorgprofielen staan in de [volledige tarieventabel voor 2027](https://zoek.officielebekendmakingen.nl/stcrt-2026-20796.html).
 
@@ -204,11 +214,11 @@ De beschikking pas in januari bekijken is geen fout; zo deed ik het zelf ook. Ma
     <span>over het verantwoordingsvrije bedrag.</span>
   </li>
   <li>
-    <a href="https://www.vgz-zorgkantoren.nl/clienten/pgb/maximumtarief" target="_blank" rel="noopener">Maximumtarief</a>
+    <a href="https://www.vgz-zorgkantoren.nl/clienten/pgb/tarieven-en-vergoedingen" target="_blank" rel="noopener">Tarieven en vergoedingen</a>
     <span>VGZ Zorgkantoren.</span>
   </li>
   <li>
-    <a href="https://www.vgz-zorgkantoren.nl/consumenten/pgb/pgb-aanvragen/zorgovereenkomst-en-zorgbeschrijving/zorgovereenkomst-wijzigen" target="_blank" rel="noopener">Zorgovereenkomst wijzigen</a>
+    <a href="https://www.vgz-zorgkantoren.nl/clienten/pgb/zorgovereenkomst-en-zorgbeschrijving/wijzigen" target="_blank" rel="noopener">Zorgovereenkomst wijzigen</a>
     <span>VGZ Zorgkantoren, over een tariefverhoging en het totale budget.</span>
   </li>
   <li>
@@ -216,7 +226,7 @@ De beschikking pas in januari bekijken is geen fout; zo deed ik het zelf ook. Ma
     <span>Rijksoverheid.</span>
   </li>
   <li>
-    <a href="https://www.vgz-zorgkantoren.nl/consumenten/pgb/verantwoordingsvrij-bedrag" target="_blank" rel="noopener">Verantwoordingsvrij bedrag</a>
+    <a href="https://www.vgz-zorgkantoren.nl/clienten/pgb/verantwoordingsvrij-bedrag/" target="_blank" rel="noopener">Verantwoordingsvrij bedrag</a>
     <span>VGZ Zorgkantoren.</span>
   </li>
 </ul>

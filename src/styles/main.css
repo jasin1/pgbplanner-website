@@ -803,6 +803,17 @@ section[id] {
   font-variant-numeric: tabular-nums;
 }
 
+/* Rustige regel boven de bronnenlijst en onder een tabel met officiële cijfers */
+.article-content .article-note {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+.article-content table + .article-note {
+  margin-top: 0.75rem;
+}
+
 /* Tabel: cijfers per jaar naast elkaar, past op een telefoon */
 .article-content table {
   width: 100%;
