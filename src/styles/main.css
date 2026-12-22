@@ -105,9 +105,9 @@ li {
   font-size: 1rem;
 }
 
+/* Geen aspect-ratio hier: die schakelt width/height op <img> uit, en dan verspringt de pagina bij laat laden. */
 img {
   display: block;
-  aspect-ratio: auto;
   width: 100%;
   height: auto;
   overflow: hidden;

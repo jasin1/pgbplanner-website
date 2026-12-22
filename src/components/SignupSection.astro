@@ -2,15 +2,22 @@
 import InstaIcon from "./InstaIcon.astro";
 import FbIcon from "./FbIcon.astro";
 const RECAPTCHA_SITE_KEY = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
+
+// Zelfde formulier op de homepage (standaardtekst) en op /contact/ (eigen kop en regel).
+type Props = { heading?: string; intro?: string; headingLevel?: "h1" | "h2" };
+
+const {
+  heading = "Een vraag? Laat gerust van je horen.",
+  intro = "Stuur een bericht over PGB Planner. Wil je alleen op de hoogte blijven van nieuwe ontwikkelingen en artikelen? Dat kan ook.",
+  headingLevel: Heading = "h2",
+} = Astro.props;
 ---
 
 <section class="padding-big section-bg-color" id="contact">
   <div class="container pgb-signup__inner">
     <div class="pgb-signup__copy">
-      <h2>Een vraag? Laat gerust van je horen.</h2>
-      <p class="text-signup">
-        Stuur een bericht over PGB Planner. Wil je alleen op de hoogte blijven van nieuwe ontwikkelingen en artikelen? Dat kan ook.
-      </p>
+      <Heading class="pgb-signup__heading">{heading}</Heading>
+      <p class="text-signup">{intro}</p>
       <div>
         <a
           href="mailto:info@pgbplanner.nl"
@@ -322,7 +329,7 @@ const RECAPTCHA_SITE_KEY = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
     flex: 1 1 55%;
   }
 
-  .pgb-signup__copy h2 {
+  .pgb-signup__copy .pgb-signup__heading {
     font-size: 2.5rem;
     line-height: 1.1;
     letter-spacing: 0.2px;
@@ -514,7 +521,7 @@ const RECAPTCHA_SITE_KEY = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
       padding: 32px 24px;
     }
 
-    .pgb-signup__copy h2 {
+    .pgb-signup__copy .pgb-signup__heading {
       font-size: 2rem;
     }
 
@@ -540,7 +547,7 @@ const RECAPTCHA_SITE_KEY = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
       max-width: 520px;
     }
 
-    .pgb-signup__copy h2 {
+    .pgb-signup__copy .pgb-signup__heading {
       font-size: 1.875rem;
     }
   }
@@ -551,7 +558,7 @@ const RECAPTCHA_SITE_KEY = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
       gap: 32px;
     }
 
-    .pgb-signup__copy h2 {
+    .pgb-signup__copy .pgb-signup__heading {
       font-size: 1.625rem;
     }
 

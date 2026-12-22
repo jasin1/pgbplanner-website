@@ -47,6 +47,7 @@ src/
 │   ├── index.astro              # Landing page (hero, features, steps, latest articles, FAQ, contact form)
 │   ├── pgb-administratie-software.astro # Product page (target term "pgb administratie software")
 │   ├── vooruitblik.astro        # Old product page; /vooruitblik 301-redirects to /pgb-administratie-software, excluded from sitemap
+│   ├── contact.astro            # Contact page: same form as the homepage (SignupSection with own heading); target of "Stuur me een bericht"
 │   ├── bedankt.astro            # Thank-you after signing up for updates (noindex)
 │   ├── bedankt-feedback.astro   # Thank-you after feedback (noindex, no header)
 │   ├── email-bevestigen.astro   # Email confirmation screen (noindex)
