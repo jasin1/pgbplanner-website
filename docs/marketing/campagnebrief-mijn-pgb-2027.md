@@ -1,6 +1,6 @@
 # Campagnebrief "Mijn pgb in 2027"
 
-Status: concept (13 december 2026), besluiten van Jasin van 13 december verwerkt. Niveau 0. Niets is gepubliceerd of verstuurd.
+Status: concept (13 december 2026), besluiten van Jasin van 13 en 22 december verwerkt. Niveau 0. Niets is gepubliceerd of verstuurd.
 Notion: V1 → Marketing → Campagnebrief Mijn pgb in 2027 (ID 2191).
 Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak 2266).
 
@@ -9,7 +9,7 @@ Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak
 | Wat | Keuze |
 |---|---|
 | Doel | Betalende klanten winnen en leren welke ingang blijvers oplevert |
-| Aanbod | 45 dagen gratis via de campagnelink, persoonlijke hulp bij inrichten, geen korting |
+| Aanbod | 45 dagen gratis via de campagnelink, hulp bij het inrichten op verzoek, geen korting |
 | Campagnelink live | Maandag 28 december, na Drip v2 stap 1 |
 | Campagnenaam (UTM) | `2026-12-mijn-pgb-2027` |
 | Ingang probleem | "Past mijn zorg in mijn budget 2027?" |
@@ -62,7 +62,7 @@ Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak
 Voorwaarden voor 28 december:
 - Drip v2 stap 1 live (taak 2259, gepland di 22 december). Zonder stap 1 geen campagnelink: wie 45 dagen krijgt, kreeg anders pas op dag 24 de welkomstmail.
 - Herkomst (UTM) opslaan bij aanmelding (taak 2261, 22 december). Zonder dit kan ik trials niet per ingang tellen.
-- Werkwijze nieuwe trials begeleiden staat (taak 2262, 23 december). Het aanbod belooft persoonlijke hulp.
+- Werkwijze nieuwe trials begeleiden staat (taak 2262, 23 december). Het aanbod biedt hulp bij het inrichten op verzoek.
 
 Ritme in de WLZ-groepen: minstens een week tussen twee posts van mij. Met posts op 29 december, 5 januari en 27 januari past de lanceringspost van de rekenhulp op of voor 22 december, tussen 12 en 20 januari, of vanaf 3 februari.
 
@@ -72,7 +72,7 @@ Het verhaal komt van Jasin zelf; ik verzin geen ervaring. Opbouw:
 1. Een eigen moment: de beschikking voor het nieuwe jaar binnen, en de vraag of de zorg erin past.
 2. Wat ik toen deed (rekenen, lijstjes) en wat ik eruit leerde.
 3. "Ik heb uitgeschreven hoe je dat uitrekent." Link met UTM naar het artikel "Beschikking 2027: past je jaar erin?". De rekenhulp komt in deze post niet voor; die krijgt een eigen post.
-4. Eén zin over het aanbod: "Wil je het hele jaar bijhouden, dan kun je PGB Planner tot en met 31 januari 45 dagen gratis proberen. Ik help je persoonlijk met inrichten."
+4. Kort over het aanbod: "Wil je het hele jaar bijhouden, dan kan dat met PGB Planner. Tot en met 31 januari: 45 dagen gratis. Hulp nodig bij het inrichten? Stuur me een bericht."
 5. Een vraag aan de groep: "Hoe reken jij uit of je uitkomt?"
 
 ### Concept hoofdpost (di 5 jan, ambitie)
@@ -81,7 +81,7 @@ Het verhaal komt van Jasin zelf; ik verzin geen ervaring. Opbouw:
 >
 > In de video zie je in 45 seconden hoe dat gaat.
 >
-> Wil je 2027 ook zo beginnen? Tot en met 31 januari kun je PGB Planner 45 dagen gratis proberen, zonder betaalgegevens. Ik help je persoonlijk met het inrichten, als je dat wilt.
+> Wil je 2027 ook zo beginnen? Dat kan met PGB Planner, zonder betaalgegevens. Tot en met 31 januari: 45 dagen gratis. Hulp nodig bij het inrichten? Stuur me een bericht.
 >
 > [link]
 
@@ -102,9 +102,9 @@ Bestaande CTA's linken naar `https://app.pgbplanner.nl/registreer`. Van 28 decem
 | Plek | Nu | Tijdens de campagne |
 |---|---|---|
 | Knop header, hero homepage, secties | Probeer 21 dagen gratis | Probeer 45 dagen gratis |
-| Regel onder de knop (homepage en productpagina) | geen | Tot en met 31 januari: 45 dagen gratis, en ik help je persoonlijk met inrichten. |
+| Regel onder de knop (homepage en productpagina) | geen | Tot en met 31 januari: 45 dagen gratis. Hulp nodig bij het inrichten? Stuur me een bericht. |
 | Hero productpagina, regel boven de knop | Zet je jaar 2027 nu al klaar, met je zorgverleners en het budget uit je beschikking. | Blijft staan |
-| FAQ "Kan ik PGB Planner gratis uitproberen?" | 21 dagen gratis uitproberen | Tot en met 31 januari kun je PGB Planner 45 dagen gratis uitproberen. Je hoeft geen betaalgegevens in te vullen en zit nergens aan vast. Wil je hulp bij het inrichten, dan help ik je persoonlijk. Daarna betaal je €20 per maand inclusief btw. |
+| FAQ "Kan ik PGB Planner gratis uitproberen?" | 21 dagen gratis uitproberen | Tot en met 31 januari kun je PGB Planner 45 dagen gratis uitproberen. Je hoeft geen betaalgegevens in te vullen en zit nergens aan vast. Daarna betaal je €20 per maand inclusief btw. Hulp nodig bij het inrichten? Stuur me een bericht. |
 | FAQ "Wat kost PGB Planner?" | Na de proefperiode van 21 dagen | Na de proefperiode kost PGB Planner €20 per maand, inclusief btw. Je kunt op elk moment opzeggen. |
 | Sticky blog-CTA (`src/content/cta/sticky.md`) | huidige tekst | Zelfde aanbodregel als onder de knop |
 
@@ -112,7 +112,7 @@ Na 31 januari gaan alle teksten terug naar 21 dagen (taak op 1 februari).
 
 ## 6. Reactivatiemail oud-trials (concept)
 
-Afspraken: één mail, samen met "Reactivatie 12 eerdere trials" (taak 2216). Pas versturen als Drip v2 stap 1 en de urenregistratie-fixes live zijn. Via Kit, met Kits afmeldlink, alleen aan wie in Kit staat met toestemming. Opnieuw starten blijft 21 dagen, via de bestaande pagina /opnieuw-starten; geen wijziging in de app. De mail biedt persoonlijke hulp bij het inrichten aan. Na de evaluatie van 21 maart kijk ik opnieuw naar de duur (besluit 13 december).
+Afspraken: één mail, samen met "Reactivatie 12 eerdere trials" (taak 2216). Pas versturen als Drip v2 stap 1 en de urenregistratie-fixes live zijn. Via Kit, met Kits afmeldlink, alleen aan wie in Kit staat met toestemming. Opnieuw starten blijft 21 dagen, via de bestaande pagina /opnieuw-starten; geen wijziging in de app. De mail biedt hulp bij het inrichten op verzoek aan. Na de evaluatie van 21 maart kijk ik opnieuw naar de duur (besluit 13 december).
 
 Onderwerp: Nieuw jaar, en PGB Planner is verder
 
@@ -120,7 +120,7 @@ Onderwerp: Nieuw jaar, en PGB Planner is verder
 >
 > Je hebt PGB Planner eerder uitgeprobeerd. Sindsdien heb ik veel verbeterd, vooral aan het invoeren van uren, en de Vooruitblik rekent nu ook 2027 door.
 >
-> Omdat er een nieuw budgetjaar begint, kun je één keer opnieuw starten, met 21 dagen om rustig je jaar klaar te zetten. Je oude gegevens staan er nog. Ik help je graag persoonlijk met het inrichten: antwoord op deze mail, dan spreken we een kort belletje af of regelen we het per mail.
+> Omdat er een nieuw budgetjaar begint, kun je één keer opnieuw starten, met 21 dagen om rustig je jaar klaar te zetten. Je oude gegevens staan er nog. Hulp nodig bij het inrichten? Antwoord op deze mail.
 >
 > Opnieuw starten: [link naar /opnieuw-starten met UTM]
 >
@@ -172,8 +172,8 @@ Bron per trial: de UTM-waarden die bij de aanmelding in Supabase staan (taak 226
 | Terugkeer | Ingelogd en iets gedaan in dag 8 t/m 14, dag 15 t/m 30 en de laatste week van de proef | Supabase of PostHog app | ingang |
 | Blijvers | Actief in de laatste week van de proef, of betaald | Supabase | ingang (hoofdmaat) |
 | Herkomst | utm_source, utm_medium, utm_content van het account | Supabase | trial |
-| Persoonlijke hulp aangeboden | Trials die de persoonlijke mail kregen (taak 2262) | Notitie per trial | ingang |
-| Persoonlijke hulp gebruikt | Trials die reageerden en geholpen zijn (belletje of mail) | Notitie per trial | ingang |
+| Hulp op verzoek aangeboden | Trials die de persoonlijke mail kregen (taak 2262) | Notitie per trial | ingang |
+| Hulp op verzoek gebruikt | Trials die reageerden en geholpen zijn (belletje of mail) | Notitie per trial | ingang |
 | Nieuwe betalers | Eerste betaling van een campagnetrial of gereactiveerde oud-trial | Supabase (Mollie) | ingang |
 
 Beslisregels voor 21 maart staan in taak 2194 en worden hier niet herhaald.
@@ -184,6 +184,7 @@ Beslisregels voor 21 maart staan in taak 2194 en worden hier niet herhaald.
 2. Het aanbod loopt tot en met zaterdag 31 januari.
 3. De mantelzorgerpost van 29 december staat los. De lancering van de rekenhulp krijgt een eigen post zodra hij klaar is, zonder vaste datum.
 4. De post eind januari gebruikt de ingang probleem.
-5. Oud-trials starten opnieuw met 21 dagen, zonder wijziging in de app. De reactivatiemail biedt persoonlijke hulp aan. Na de evaluatie van 21 maart opnieuw bekijken.
+5. Oud-trials starten opnieuw met 21 dagen, zonder wijziging in de app. De reactivatiemail biedt hulp op verzoek aan (gewijzigd door besluit 8). Na de evaluatie van 21 maart opnieuw bekijken.
 6. Alleen de twee WLZ-groepen plus de eigen pagina's, met minstens een week tussen twee posts van mij in die groepen.
 7. De januarimail aan de Kit-lijst hoort bij de campagne, met aparte links per ingang.
+8. (22 december) Geen belofte om elk account persoonlijk in te richten, alleen hulp op verzoek. Vaste tekst: "Tot en met 31 januari: 45 dagen gratis. Hulp nodig bij het inrichten? Stuur me een bericht."
