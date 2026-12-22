@@ -140,6 +140,7 @@ Basis-URL's:
 
 | Moment | Plek | utm_source | utm_medium | utm_content | Volledige link |
 |---|---|---|---|---|---|
+| 28 dec t/m 31 jan | Korte link /registreer (demo-video) | video | video | ambitie-demo-video | `https://www.pgbplanner.nl/registreer` stuurt door naar `https://app.pgbplanner.nl/registreer?utm_source=video&utm_medium=video&utm_campaign=2026-12-mijn-pgb-2027&utm_content=ambitie-demo-video&actie=pgb45`. Daarbuiten: `utm_campaign=product-vooruitblik-okt26`, zonder `utm_content` en zonder actie (`src/pages/registreer.astro`) |
 | 29 dec | WLZ aanvragen en PGB Budgets | facebook | social | probleem-kerst-wlz-aanvragen-pgb-budgets | `https://www.pgbplanner.nl/blog/toekenningsbeschikking-pgb-2027/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-kerst-wlz-aanvragen-pgb-budgets` |
 | 29 dec | WLZ - Wet Langdurige Zorg | facebook | social | probleem-kerst-wlz-wet-langdurige-zorg | `https://www.pgbplanner.nl/blog/toekenningsbeschikking-pgb-2027/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=probleem-kerst-wlz-wet-langdurige-zorg` |
 | 5 jan | WLZ aanvragen en PGB Budgets | facebook | social | ambitie-demo-wlz-aanvragen-pgb-budgets | `https://www.pgbplanner.nl/pgb-administratie-software/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-mijn-pgb-2027&utm_content=ambitie-demo-wlz-aanvragen-pgb-budgets` |
