@@ -300,6 +300,11 @@ const jsonLd = JSON.stringify([
         Verzonnen getallen, door mij gerekend en afgerond op hele euro's. Geen
         officiële bedragen.
       </p>
+      <p>
+        Liever eerst zelf rekenen? Lees{" "}
+        <a class="pp-link" href="/blog/toekenningsbeschikking-pgb-2027/">hoe je je beschikking voor 2027 naast je kosten legt</a>, of{" "}
+        <a class="pp-link" href="/blog/pgb-salarisverhoging-berekenen/">hoeveel je in 2027 per uur mag betalen</a>.
+      </p>
       <div class="pp-cta">
         <a class="btn btn-primary" href={REGISTRATION_URL} data-position="example">Reken het uit voor je eigen budget</a>
       </div>
@@ -616,6 +621,18 @@ const jsonLd = JSON.stringify([
     .pp-narrow .pp-small {
       font-size: 0.9375rem;
       color: var(--color-body-text);
+    }
+
+    /* Tekstlinks naar artikelen: zelfde stijl als in een artikel */
+    .pp-link {
+      color: var(--color-l-blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1.5px;
+    }
+
+    .pp-link:hover {
+      color: var(--color-secondary);
     }
 
     /* Stappen en FAQ */

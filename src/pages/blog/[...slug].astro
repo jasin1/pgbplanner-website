@@ -18,6 +18,24 @@ type Props = { post: CollectionEntry<"blog"> };
 
 const { post } = Astro.props;
 const { Content } = await post.render();
+
+const origin = Astro.site ?? new URL("https://www.pgbplanner.nl");
+const url = new URL(`/blog/${post.slug}/`, origin).href;
+const organization = { "@type": "Organization", name: "PGB Planner", url: origin.href };
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: post.data.title,
+  description: post.data.description,
+  inLanguage: "nl",
+  url,
+  mainEntityOfPage: url,
+  ...(post.data.image && { image: new URL(post.data.image, origin).href }),
+  datePublished: post.data.pubDate.toISOString().slice(0, 10),
+  dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10),
+  author: organization,
+  publisher: organization,
+}).replace(/</g, "\\u003c");
 ---
 
 <BaseLayout
@@ -27,9 +45,11 @@ const { Content } = await post.render();
   ogType="article"
   ogImage={post.data.image}
 >
+  <script type="application/ld+json" slot="head" set:html={jsonLd} />
   <BlogPostLayout
     title={post.data.title}
     pubDate={post.data.pubDate}
+    updatedDate={post.data.updatedDate}
     slug={post.slug}
     readingTime={leestijd(post.body)}
   >
