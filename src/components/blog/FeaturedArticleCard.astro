@@ -1,5 +1,5 @@
 ---
-import { formatArticleDate } from "../../lib/blog";
+import { formatArticleDate, hyphenateTitle } from "../../lib/blog";
 
 interface Props {
   href: string;
@@ -30,7 +30,7 @@ const {
     <span class="blog-featured__meta-separator" aria-hidden="true">&middot;</span>
     <time class="blog-featured__date" datetime={pubDate.toISOString()}>{formatArticleDate(pubDate)}</time>
   </div>
-  <h2 class="blog-featured__title">{title}</h2>
+  <h2 class="blog-featured__title">{hyphenateTitle(title)}</h2>
   {heroSrc && (
     <img class="blog-featured__image" src={heroSrc} alt={heroAlt} loading="eager" decoding="async" />
   )}

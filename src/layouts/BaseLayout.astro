@@ -27,7 +27,7 @@ const pathname = Astro.url?.pathname || "/";
 const canonical = origin + pathname;
 const absoluteOg = ogImage.startsWith("http") ? ogImage : `${origin}${ogImage}`;
 
-let pageType: "homepage" | "blog" | "other" = "other";
+let pageType: "homepage" | "blog" | "contact" | "other" = "other";
 let pageSlug = pathname;
 
 if (pathname === "/") {
@@ -36,6 +36,8 @@ if (pathname === "/") {
 } else if (pathname.startsWith("/blog/")) {
   pageType = "blog";
   pageSlug = pathname.replace(/^\/blog\//, "").replace(/\/$/, "");
+} else if (/^\/contact\/?$/.test(pathname)) {
+  pageType = "contact";
 }
 ---
 

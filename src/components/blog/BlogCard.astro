@@ -1,5 +1,5 @@
 ---
-import { formatArticleDate } from "../../lib/blog";
+import { formatArticleDate, hyphenateTitle } from "../../lib/blog";
 
 interface Props {
   href: string;
@@ -30,7 +30,7 @@ const Heading = headingLevel;
   )}
   <div class="blog-card__body">
     <time class="blog-card__date" datetime={pubDate.toISOString()}>{formatArticleDate(pubDate)}</time>
-    <Heading class="blog-card__title h3-style">{title}</Heading>
+    <Heading class="blog-card__title h3-style">{hyphenateTitle(title)}</Heading>
     <p class="blog-card__description">{teaser}</p>
   </div>
 </a>
@@ -76,13 +76,12 @@ const Heading = headingLevel;
   /*
     .h3-style (main.css) sets the font-size/line-height/letter-spacing so the
     title looks identical whether the tag is an h2 (blog index) or h3
-    (homepage). This class only adds what .h3-style doesn't: color and
-    long-word wrapping, so it overrides the global h2/h3 tag styles without
-    !important.
+    (homepage). This class only adds the color .h3-style doesn't set, so it
+    overrides the global h2/h3 tag styles without !important. Hyphenation of
+    long words is in main.css.
   */
   .blog-card__title {
     color: var(--color-l-blue);
-    overflow-wrap: break-word;
   }
 
   .blog-card__description {

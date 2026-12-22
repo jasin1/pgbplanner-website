@@ -131,6 +131,20 @@ h5 {
   font-weight: 700;
 }
 
+/*
+  Artikeltitels op de homepage en het blogoverzicht: lange woorden breken af met een streepje,
+  gewone woorden blijven heel. Vaste afbreekpunten staan in hyphenateTitle() in lib/blog.ts.
+*/
+.blog-card__title,
+.blog-featured__title {
+  overflow-wrap: break-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  -webkit-hyphenate-limit-before: 8;
+  -webkit-hyphenate-limit-after: 8;
+  hyphenate-limit-chars: 16 5 5;
+}
+
 h1 span {
   font-family: var(--font-heading);
 }
