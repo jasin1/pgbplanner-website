@@ -1,5 +1,5 @@
 ---
-import { isBlogIndexThresholdMet } from "../../lib/blog";
+import { formatArticleDate, isBlogIndexThresholdMet } from "../../lib/blog";
 import Calendar from "./icons/Calendar.astro";
 import Clock from "./icons/Clock.astro";
 import Mail from "./icons/Mail.astro";
@@ -11,11 +11,12 @@ import StickyCta from "./StickyCta.astro";
 type Props = {
   title: string;
   pubDate: Date;
+  updatedDate?: Date;
   slug: string;
   readingTime: number;
 };
 
-const { title, pubDate, slug, readingTime } = Astro.props;
+const { title, pubDate, updatedDate, slug, readingTime } = Astro.props;
 const showBacklink = await isBlogIndexThresholdMet();
 
 const origin =
@@ -28,11 +29,8 @@ const mailHref = `mailto:?subject=${encodedTitle}&body=${encodedUrl}`;
 const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`;
 const whatsappHref = `https://wa.me/?text=${encodeURIComponent(`${title} ${canonicalUrl}`)}`;
 
-const formattedDate = pubDate.toLocaleDateString("nl-NL", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-});
+const formattedDate = formatArticleDate(pubDate);
+const formattedUpdate = updatedDate && formatArticleDate(updatedDate);
 ---
 
 <section class="blog-post">
@@ -44,6 +42,9 @@ const formattedDate = pubDate.toLocaleDateString("nl-NL", {
     <h1 class="blog-post__title">{title}</h1>
     <div class="blog-post__meta">
       <span class="blog-post__meta-item"><Calendar size={16} /> {formattedDate}</span>
+      {formattedUpdate && (
+        <span class="blog-post__meta-item">Bijgewerkt op {formattedUpdate}</span>
+      )}
       <span class="blog-post__meta-item"><Clock size={16} /> Leestijd: {readingTime} min</span>
       <div class="blog-post__share blog-post__share--top">
         <span class="blog-post__share-label">Deel artikel:</span>

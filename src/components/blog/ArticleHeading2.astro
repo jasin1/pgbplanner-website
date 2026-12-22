@@ -1,0 +1,18 @@
+---
+// Vervangt elke "## kop" in artikelen (zie pages/blog/[...slug].astro).
+// Onder de kop "## Bronnen" komt vanzelf de vaste regel, direct boven de bronnenlijst.
+type Props = { id?: string };
+
+const { id } = Astro.props;
+---
+
+<h2 id={id}><slot /></h2>
+{
+  id === "bronnen" && (
+    <p class="article-note">
+      PGB Planner is onafhankelijk en hoort niet bij de SVB of een zorgkantoor. We controleren onze
+      artikelen zorgvuldig met de bronnen hieronder. Vragen of een aanvulling?{" "}
+      <a href="/contact/">Stuur me een bericht</a>.
+    </p>
+  )
+}

@@ -37,21 +37,21 @@ const screens = [
 ];
 
 // Rekenvoorbeeld: verzonnen getallen, door mij gerekend (lexicon: "in dit voorbeeld").
-// Peildatum 1 januari, een heel jaar: 52 weken, geen vakantieweken. Geen jaartal (besluit 3 dec).
-// Werkgeverslasten 17,54%: het lage tarief 2026, zoals de app het als keuze aanbiedt.
+// Peildatum 1 januari 2027, een heel jaar: 52 weken, geen vakantieweken. Jaartal 2027 (besluit 22 dec, vervangt "geen jaartal" van 3 dec).
+// Werkgeverslasten 18,30%: het lage tarief 2027 van de SVB.
 // Wlz-budget € 60.000 (zelfde als de video). Rekenen zoals de app: uurtarief x uren, plus werkgeverslasten
 // waar die aan staan; vast maandbedrag x 12; geen aparte vakantiegeldberekening.
-// Zorgverlener A (arbeidsovereenkomst): €21 x 20 uur x 52 weken = €21.840, plus 17,54% = €25.670,736 (getoond als €25.671).
+// Zorgverlener A (arbeidsovereenkomst): €21 x 20 uur x 52 weken = €21.840, plus 18,30% = €25.836,72 (getoond als €25.837).
 // Zorgverlener B (zzp): €42 x 6 uur x 52 weken = €13.104.
 // Zorgverlener C (familielid, zorgovereenkomst, vast per maand, geen werkgeverslasten): €1.500 x 12 = €18.000.
-// Totaal €56.774,736; over: €60.000 - €56.774,736 = €3.225,264 (getoond als €3.225).
-// Wijziging A vanaf juli naar 24 uur: extra €21 x 4 x 26 x 1,1754 = €2.567,074;
-// over €3.225,264 - €2.567,074 = €658,190 (getoond als €658).
+// Totaal €56.940,72; over: €60.000 - €56.940,72 = €3.059,28 (getoond als €3.059).
+// Wijziging A vanaf juli naar 24 uur: extra €21 x 4 x 26 x 1,183 = €2.583,672;
+// over €3.059,28 - €2.583,672 = €475,608 (getoond als €476).
 const example = [
   { label: "Je budget voor het hele jaar", value: "€ 60.000" },
   {
-    label: "Zorgverlener A, met arbeidsovereenkomst: 20 uur per week, € 21 per uur, 17,54% werkgeverslasten",
-    value: "€ 25.671",
+    label: "Zorgverlener A, met arbeidsovereenkomst: 20 uur per week, € 21 per uur, 18,30% werkgeverslasten",
+    value: "€ 25.837",
   },
   { label: "Zorgverlener B, zzp'er: 6 uur per week, € 42 per uur", value: "€ 13.104" },
   {
@@ -282,7 +282,7 @@ const jsonLd = JSON.stringify([
     <div class="container pp-narrow">
       <h2>Een voorbeeld</h2>
       <p>
-        In dit voorbeeld is het 1 januari. Je budget voor het hele jaar is
+        In dit voorbeeld is het 1 januari 2027. Je budget voor het hele jaar is
         € 60.000, uit de Wlz. Drie zorgverleners werken het hele jaar, 52 weken.
       </p>
       <dl class="pp-example border-soft">
@@ -296,17 +296,22 @@ const jsonLd = JSON.stringify([
         }
         <div class="pp-example__row pp-example__total">
           <dt>In dit voorbeeld blijft er eind december over</dt>
-          <dd>€ 3.225</dd>
+          <dd>€ 3.059</dd>
         </div>
       </dl>
       <p>
         Gaat zorgverlener A vanaf juli 24 uur per week werken, dan blijft er in
-        dit voorbeeld € 658 over. Dat zie je in Vooruitblik voordat je iets
+        dit voorbeeld € 476 over. Dat zie je in Vooruitblik voordat je iets
         afspreekt.
       </p>
       <p class="pp-small">
         Verzonnen getallen, door mij gerekend en afgerond op hele euro's. Geen
         officiële bedragen.
+      </p>
+      <p>
+        Liever eerst zelf rekenen? Lees{" "}
+        <a class="pp-link" href="/blog/toekenningsbeschikking-pgb-2027/">hoe je je beschikking voor 2027 naast je kosten legt</a>, of{" "}
+        <a class="pp-link" href="/blog/pgb-salarisverhoging-berekenen/">hoeveel je in 2027 per uur mag betalen</a>.
       </p>
       <div class="pp-cta">
         <a class="btn btn-primary" href={REGISTRATION_URL} data-position="example">Reken het uit voor je eigen budget</a>
@@ -636,6 +641,18 @@ const jsonLd = JSON.stringify([
     .pp-narrow .pp-small {
       font-size: 0.9375rem;
       color: var(--color-body-text);
+    }
+
+    /* Tekstlinks naar artikelen: zelfde stijl als in een artikel */
+    .pp-link {
+      color: var(--color-l-blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1.5px;
+    }
+
+    .pp-link:hover {
+      color: var(--color-secondary);
     }
 
     /* Stappen en FAQ */

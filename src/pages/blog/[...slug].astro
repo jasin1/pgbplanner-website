@@ -4,6 +4,7 @@ export const prerender = true;
 import { type CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import BlogPostLayout from "../../components/blog/BlogPostLayout.astro";
+import ArticleHeading2 from "../../components/blog/ArticleHeading2.astro";
 import { getPublishedPosts, leestijd } from "../../lib/blog";
 
 export async function getStaticPaths() {
@@ -18,6 +19,30 @@ type Props = { post: CollectionEntry<"blog"> };
 
 const { post } = Astro.props;
 const { Content } = await post.render();
+
+// De regel boven de bronnen komt alleen in artikelen met "## Bronnen" en een bronnenlijst.
+const hasSources = /^## Bronnen\s+<ul class="bronnen">/m.test(post.body);
+if (!hasSources) {
+  console.warn(`[blog] ${post.slug}: geen "## Bronnen" met <ul class="bronnen">, regel boven de bronnen ontbreekt.`);
+}
+
+const origin = Astro.site ?? new URL("https://www.pgbplanner.nl");
+const url = new URL(`/blog/${post.slug}/`, origin).href;
+const organization = { "@type": "Organization", name: "PGB Planner", url: origin.href };
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: post.data.title,
+  description: post.data.description,
+  inLanguage: "nl",
+  url,
+  mainEntityOfPage: url,
+  ...(post.data.image && { image: new URL(post.data.image, origin).href }),
+  datePublished: post.data.pubDate.toISOString().slice(0, 10),
+  dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10),
+  author: organization,
+  publisher: organization,
+}).replace(/</g, "\\u003c");
 ---
 
 <BaseLayout
@@ -27,12 +52,14 @@ const { Content } = await post.render();
   ogType="article"
   ogImage={post.data.image}
 >
+  <script type="application/ld+json" slot="head" set:html={jsonLd} />
   <BlogPostLayout
     title={post.data.title}
     pubDate={post.data.pubDate}
+    updatedDate={post.data.updatedDate}
     slug={post.slug}
     readingTime={leestijd(post.body)}
   >
-    <Content />
+    <Content components={hasSources ? { h2: ArticleHeading2 } : {}} />
   </BlogPostLayout>
 </BaseLayout>
