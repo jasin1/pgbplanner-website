@@ -89,7 +89,7 @@ public/
 - No em dashes (—) in copy — recognizable AI pattern
 - No jargon unless the audience uses it daily (PGB, SVB, zorgkantoor are fine)
 - Blog posts use MDX in `src/content/blog/[slug]/index.mdx`, with `hero.jpg` in the same folder. Start from `src/content/blog/_templates/blog-post.md`
-- Blog schema requires: title, description, pubDate; draft defaults to true (set `draft: false` to publish). Optional: titleTag (document title), heroAlt, image (OG image, e.g. `/og/<slug>.jpg`), teaser (homepage text, falls back to description). Articles set `slug` in frontmatter for the URL
+- Blog schema requires: title, description, pubDate; draft defaults to true (set `draft: false` to publish). Optional: titleTag (document title), heroAlt, image (OG image, e.g. `/og/<slug>.jpg`), teaser (homepage text, falls back to description), updatedDate (date of the last change to the content, only when facts or text really changed; shown as "Bijgewerkt op", and used for `dateModified` in the structured data and `lastmod` in the sitemap). Articles set `slug` in frontmatter for the URL
 - Read `docs/marketing/editorial-guide.md` before any blog or content work. It is the leading source for editorial principles, tone, sourcing and factchecking.
 - `docs/marketing/blog-product-cta-spec.md` governs how PGB Planner appears commercially inside an article.
 - Read `docs/marketing/blog-content-blocks.md` before adding or editing any in-article content block.

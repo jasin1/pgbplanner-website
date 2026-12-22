@@ -826,6 +826,9 @@ section[id] {
 
 .article-content :is(th, td):not(:first-child) {
   text-align: right;
+}
+
+.article-content td:not(:first-child) {
   white-space: nowrap;
 }
 

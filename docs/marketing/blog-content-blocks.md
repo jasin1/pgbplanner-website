@@ -13,3 +13,5 @@ Dit document is een korte conventie, geen tweede designsysteem.
 5. `.product-cta` en `.bronnen` vallen buiten dit systeem. Voeg ze hier niet aan toe.
 
 6. Verzin geen nieuwe blokstijl wanneer `.callout`, eventueel met modifier, al voldoet.
+
+7. Gebruik een gewone Markdown-tabel als cijfers per jaar of per situatie naast elkaar staan. De stijl staat in `main.css` (`.article-content table`) en vraagt geen class. Houd het bij maximaal drie kolommen, zodat de tabel op een telefoon past: links de omschrijving, rechts de bedragen. Een tabel mag in een `.callout` staan, bijvoorbeeld in "In het kort". Van elk cijfer staat de bron onder "Bronnen".

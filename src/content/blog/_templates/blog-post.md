@@ -7,6 +7,8 @@ heroAlt: ""
 # Optioneel: korte tekst voor de homepage, gericht op iemand die de site al kent.
 # Laat het veld weg om automatisch terug te vallen op description.
 # teaser: "..."
+# Optioneel: datum van de laatste inhoudelijke wijziging. Alleen invullen als feiten of tekst echt zijn veranderd.
+# updatedDate: 2027-01-01
 ---
 
 # 
