@@ -59,6 +59,11 @@ Update this file when pages are added, removed, or renamed.
 **Layout:** BaseLayout with `minimal={true}` (MinimalHeader: logo only; MinimalFooter: privacy link only), prerendered, + TallyEmbed component
 **Notes:** `noindex`, excluded from the XML sitemap. Tally's embed.js passes `?bron=` on to the hidden field `bron`; one link per channel, e.g. `/enquete?bron=<channel>`. Tally redirects to the thank-you page below on completion (setting in Tally)
 
+### /enquete-meerdere-pgbs (enquete-meerdere-pgbs/index.astro)
+**Purpose:** Survey page for people who manage more than one pgb, embedded Tally form OQ0Y8p
+**Layout:** BaseLayout with `minimal={true}`, prerendered, + TallyEmbed component
+**Notes:** `noindex`, excluded from the XML sitemap. `?bron=` fills the hidden field `bron`, same as /enquete. The thank-you screen is inside the Tally form, so there is no separate thank-you page or redirect
+
 ### /enquete/bedankt and /enquete-gestopt/bedankt (enquete/bedankt.astro, enquete-gestopt/bedankt.astro)
 **Purpose:** Thank-you pages after the survey, centered, with one primary button: /enquete/bedankt → /pgb-administratie-software/, /enquete-gestopt/bedankt → /
 **Layout:** BaseLayout (normal header, prerendered) + SurveyThanks component

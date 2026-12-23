@@ -14,6 +14,7 @@ const excludedFromSitemap = [
   '/enquete/bedankt/',
   '/enquete-gestopt/',
   '/enquete-gestopt/bedankt/',
+  '/enquete-meerdere-pgbs/',
 ];
 
 // Sitemap <lastmod> per article: updatedDate from the frontmatter, otherwise pubDate.
