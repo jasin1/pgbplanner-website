@@ -6,11 +6,15 @@ const faqs = [
     question: "Wat is PGB Planner?",
     answer:
       "PGB Planner is online PGB-software voor budgethouders en budgetbeheerders. Je voegt je budget en zorgverleners toe en houdt je uitgaven bij. Met Vooruitblik bereken je of je geplande zorgkosten binnen je resterende jaarbudget passen. Het werkt in je browser, naast het SVB-portaal, en kost na 21 dagen gratis proberen €20 per maand.",
+    campaignAnswer:
+      "PGB Planner is online PGB-software voor budgethouders en budgetbeheerders. Je voegt je budget en zorgverleners toe en houdt je uitgaven bij. Met Vooruitblik bereken je of je geplande zorgkosten binnen je resterende jaarbudget passen. Het werkt in je browser, naast het SVB-portaal. Tot en met 31 januari probeer je het 45 dagen gratis, daarna kost het €20 per maand.",
   },
   {
     question: "Hoe werkt de gratis proefperiode?",
     answer:
       "Je kunt PGB Planner 21 dagen gratis uitproberen. Je hoeft geen betaalgegevens in te vullen en zit nergens aan vast. Tijdens de proefperiode kun je alle functies gebruiken en rustig ontdekken of PGB Planner bij jouw situatie past. Besluit je daarna verder te gaan, dan betaal je €20 per maand inclusief btw.",
+    campaignAnswer:
+      "Tot en met 31 januari kun je PGB Planner 45 dagen gratis uitproberen. Je hoeft geen betaalgegevens in te vullen en zit nergens aan vast. Daarna betaal je €20 per maand inclusief btw. Hulp nodig bij het inrichten? Stuur me een bericht.",
   },
   {
     question: "Vervangt PGB Planner het SVB-portaal?",
@@ -21,6 +25,8 @@ const faqs = [
     question: "Wat kost PGB Planner na de proefperiode?",
     answer:
       "Na de proefperiode van 21 dagen kost PGB Planner €20 per maand, inclusief btw. Je kunt op elk moment opzeggen en zit nergens aan vast.",
+    campaignAnswer:
+      "Na de proefperiode kost PGB Planner €20 per maand, inclusief btw. Je kunt op elk moment opzeggen.",
   },
   {
     question: "Moet ik iets installeren?",
@@ -45,7 +51,7 @@ const faqs = [
   <div class="faq-list">
     {
       faqs.map((item) => (
-        <FaqItem question={item.question} answer={item.answer} />
+        <FaqItem question={item.question} answer={item.answer} campaignAnswer={item.campaignAnswer} />
       ))
     }
   </div>

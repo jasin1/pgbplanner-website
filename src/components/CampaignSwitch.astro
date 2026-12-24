@@ -1,0 +1,38 @@
+---
+// Staat in <head> van BaseLayout en draait vóór de eerste weergave, zodat een bezoeker
+// nooit eerst de verkeerde tekst ziet. Uitleg: src/lib/campaign.ts.
+import {
+  CAMPAIGN_CODE,
+  CAMPAIGN_STARTS_AT,
+  CAMPAIGN_ENDS_AT,
+  CAMPAIGN_TEST_PARAM,
+  CAMPAIGN_TEST_STORAGE_KEY,
+  LIVE_HOSTS,
+} from "../lib/campaign";
+---
+
+<script
+  is:inline
+  define:vars={{
+    code: CAMPAIGN_CODE,
+    start: CAMPAIGN_STARTS_AT,
+    end: CAMPAIGN_ENDS_AT,
+    testParam: CAMPAIGN_TEST_PARAM,
+    testKey: CAMPAIGN_TEST_STORAGE_KEY,
+    liveHosts: LIVE_HOSTS,
+  }}
+>
+  var now = Date.now();
+  var on = now >= start && now < end;
+  if (liveHosts.indexOf(location.hostname) === -1) {
+    try {
+      var force = new URLSearchParams(location.search).get(testParam);
+      if (force === "aan" || force === "uit") sessionStorage.setItem(testKey, force);
+      var stored = sessionStorage.getItem(testKey);
+      if (stored) on = stored === "aan";
+    } catch (e) {
+      // sessionStorage niet beschikbaar: alleen de datum telt
+    }
+  }
+  if (on) document.documentElement.dataset.campaign = code;
+</script>

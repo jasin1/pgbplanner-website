@@ -30,6 +30,9 @@ const cta = defineCollection({
     .object({
       text: ctaCopy,
       buttonText: ctaCopy,
+      // Optioneel: tekst tijdens de campagne (src/lib/campaign.ts). Beide of geen van beide.
+      campaignText: ctaCopy.optional(),
+      campaignButtonText: ctaCopy.optional(),
       destination: z.string().regex(/^(\/|https:\/\/)/),
     })
     .strict(),

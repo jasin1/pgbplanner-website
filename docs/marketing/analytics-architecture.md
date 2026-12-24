@@ -58,6 +58,8 @@ Uitzondering met reden: `blog_cta_viewed` en `blog_cta_clicked` meten een andere
 
 Sinds 13 november 2026 gaan de blog-CTA's direct naar de aanmelding in de app (zie `blog-product-cta-spec.md`, sectie 8). Een klik op een blog-CTA levert daarom zowel `blog_cta_clicked` als `product_cta_clicked` op. Blogklikken zijn in `product_cta_clicked` te herkennen aan `page_type = blog` en `position` (`inline` of `sticky`); de homepage heeft `page_type = homepage`, de productpagina `page_type = other` met `page_slug = /pgb-administratie-software/` (tot de herbouw van november 2026 was dat `/vooruitblik`, dat nu met een 301 doorverwijst). Knoppen op de productpagina: `position` = `header`, `hero`, `example`, `video` of `bottom`. Vanaf deze datum stijgt `product_cta_clicked` dus met de blogklikken; vergelijk niet zonder dat filter met de periode ervoor.
 
+De contactpagina `/contact/` (sinds eind december 2026) heeft `page_type = contact`. Berichten via het formulier op de homepage houden `page_type = homepage`; tel voor het totaal van `contact_form_submitted` beide op.
+
 ### Twee ritmes van aflezen
 
 **Wekelijks, tijdens publicatie.** Vraag: werkt het. Komt er verkeer binnen, wordt er op de CTA geklikt, gebeurt er überhaupt iets. Kleine aantallen zijn hier bruikbaar, want nul is een duidelijk antwoord. Niet vergelijken tussen bronnen.

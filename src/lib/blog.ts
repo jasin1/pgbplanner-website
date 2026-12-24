@@ -42,6 +42,17 @@ export function getHeroImageSrc(postId: string): string | undefined {
   return match?.[1]?.default?.src;
 }
 
+// Onzichtbaar afbreekpunt (soft hyphen) in woorden die breder zijn dan een artikelkaart. De browser
+// toont alleen een streepje als het woord echt niet past. Andere lange woorden breekt de browser zelf
+// af (hyphens: auto in main.css), maar niet elke browser heeft een Nederlandse woordenlijst.
+const LONG_WORDS: [RegExp, string][] = [
+  [/(toekennings)(beschikking)/gi, "$1\u00AD$2"],
+];
+
+export function hyphenateTitle(title: string): string {
+  return LONG_WORDS.reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), title);
+}
+
 export function formatArticleDate(pubDate: Date): string {
   return pubDate.toLocaleDateString("nl-NL", {
     day: "numeric",

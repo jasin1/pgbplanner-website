@@ -1,0 +1,33 @@
+---
+export const prerender = true;
+
+// Korte link /registreer (video). Stuurt door naar de app met de video-UTM's. Tijdens de
+// campagne (dezelfde datumlogica als de knoppen: CampaignSwitch, src/lib/campaign.ts)
+// met de campagne-UTM's uit de campagnebrief (sectie 7) en actie=pgb45. Daarna vanzelf
+// weer de oude video-UTM's zonder code.
+// Zonder JavaScript: doorsturen met de oude UTM's, zonder code. Vervangt de regel in public/_redirects.
+import CampaignSwitch from "../components/CampaignSwitch.astro";
+import { CAMPAIGN_CODE, CAMPAIGN_PARAM } from "../lib/campaign";
+
+const BASE = "https://app.pgbplanner.nl/registreer";
+const TARGET = `${BASE}?utm_source=video&utm_medium=video&utm_campaign=product-vooruitblik-okt26`;
+const CAMPAIGN_TARGET = `${BASE}?utm_source=video&utm_medium=video&utm_campaign=2026-12-mijn-pgb-2027&utm_content=ambitie-demo-video&${CAMPAIGN_PARAM}=${CAMPAIGN_CODE}`;
+---
+
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>PGB Planner</title>
+    <CampaignSwitch />
+    <script is:inline define:vars={{ target: TARGET, campaignTarget: CAMPAIGN_TARGET, code: CAMPAIGN_CODE }}>
+      location.replace(document.documentElement.dataset.campaign === code ? campaignTarget : target);
+    </script>
+    <noscript><meta http-equiv="refresh" content={`0;url=${TARGET}`} /></noscript>
+  </head>
+  <body>
+    <p><a href={TARGET}>Ga verder naar aanmelden bij PGB Planner</a></p>
+  </body>
+</html>

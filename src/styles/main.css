@@ -131,6 +131,20 @@ h5 {
   font-weight: 700;
 }
 
+/*
+  Artikeltitels op de homepage en het blogoverzicht: lange woorden breken af met een streepje,
+  gewone woorden blijven heel. Vaste afbreekpunten staan in hyphenateTitle() in lib/blog.ts.
+*/
+.blog-card__title,
+.blog-featured__title {
+  overflow-wrap: break-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  -webkit-hyphenate-limit-before: 8;
+  -webkit-hyphenate-limit-after: 8;
+  hyphenate-limit-chars: 16 5 5;
+}
+
 h1 span {
   font-family: var(--font-heading);
 }
@@ -1058,3 +1072,21 @@ section[id] {
   opacity: 1;
 }
 
+
+/*--------- Campagne "Mijn pgb in 2027" (src/lib/campaign.ts) -----------*/
+/* Zonder html[data-campaign] (standaard, ook zonder JavaScript) geen campagnetekst. */
+html:not([data-campaign="pgb45"]) [data-campaign-show],
+html[data-campaign="pgb45"] [data-campaign-hide] {
+  display: none !important;
+}
+
+.campaign-offer {
+  margin-top: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.contact-text-link {
+  color: inherit;
+  text-decoration: underline;
+}
