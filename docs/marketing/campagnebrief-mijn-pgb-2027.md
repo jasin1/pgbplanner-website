@@ -56,7 +56,7 @@ Evaluatie: 21 maart 2027 (taak 2194). Seizoensbeslissing: 28 februari 2027 (taak
 | vr 8 jan | Januarimail aan de Kit-lijst, met aanbod (en de rekenhulp als die live staat) | beide, aparte links | E-mail (Kit) | /pgb-administratie-software, rekenhulp | Jasin |
 | geen vaste datum | Lancering rekenhulp, eigen post zodra hij klaar is (taak 2263) | probleem | Beide WLZ-groepen | Rekenhulp | Jasin |
 | wo 27 jan | Post rond de eerste maand van 2027 | probleem | Beide WLZ-groepen | Rekenhulp, of artikel beschikking 2027 als de rekenhulp nog niet live is | Jasin |
-| za 31 jan | Laatste dag aanbod | | | | |
+| zo 31 jan | Laatste dag aanbod | | | | |
 | ma 1 feb | Aanbod van de website halen, terug naar 21 dagen | | Website | | Claude Code bouwt, Jasin zet live |
 
 Voorwaarden voor 28 december:
@@ -93,7 +93,7 @@ Het verhaal komt van Jasin zelf; ik verzin geen ervaring. Opbouw:
 >
 > (Staat de rekenhulp nog niet live: "Hoe ik dat uitreken, staat hier: [link naar artikel]".)
 >
-> Wil je het hele jaar bijhouden: tot en met zaterdag kun je PGB Planner nog 45 dagen gratis proberen.
+> Wil je het hele jaar bijhouden: tot en met zondag kun je PGB Planner nog 45 dagen gratis proberen.
 
 ## 5. Teksten aanbod (website)
 
@@ -181,7 +181,7 @@ Beslisregels voor 21 maart staan in taak 2194 en worden hier niet herhaald.
 ## 9. Besluiten Jasin (13 december 2026)
 
 1. 45 dagen voor elke aanmelding via een aanmeldknop op de website van 28 december tot en met 31 januari, via één campagnelink die Drip v2 stap 1 bouwt.
-2. Het aanbod loopt tot en met zaterdag 31 januari.
+2. Het aanbod loopt tot en met zondag 31 januari.
 3. De mantelzorgerpost van 29 december staat los. De lancering van de rekenhulp krijgt een eigen post zodra hij klaar is, zonder vaste datum.
 4. De post eind januari gebruikt de ingang probleem.
 5. Oud-trials starten opnieuw met 21 dagen, zonder wijziging in de app. De reactivatiemail biedt hulp op verzoek aan (gewijzigd door besluit 8). Na de evaluatie van 21 maart opnieuw bekijken.
