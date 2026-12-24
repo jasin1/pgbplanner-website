@@ -68,8 +68,8 @@ Website ombouwen van pre-launch wachtlijst-taal naar live product met trial-firs
 **STATUS: APPROVED**
 
 **Kop:** Weet het hele jaar of je uitkomt met je PGB-budget.
-**Sub:** PGB Planner rekent je uitgaven en zorgverleners automatisch door, zodat je op tijd ziet of je op koers ligt en niet voor verrassingen komt te staan.
-**Regel boven de knoppen (24 december 2026):** Zet je jaar 2027 klaar, met je zorgverleners en het budget uit je beschikking.
+**Sub (24 december 2026):** Met PGB Planner houd je je budget, zorgverleners en uren online bij. Je ziet steeds wat er overblijft, ook voor 2027.
+**Regel:** dit is de enige alinea tussen de kop en de knoppen. De hero spreekt mensen aan, geen zoekmachines, en blijft kort op mobiel.
 **Tweede knop (24 december 2026):** Bekijk een voorbeeld (naar het rekenvoorbeeld op de productpagina: `/pgb-administratie-software/?via=homepage#voorbeeld`)
 **Vervangt:** de knop "Blijf op de hoogte" (naar het contactformulier). Wie twijfelt, wil zien wat het doet. Updates blijven een vinkje in het formulier onderaan.
 
@@ -79,6 +79,8 @@ Website ombouwen van pre-launch wachtlijst-taal naar live product met trial-firs
 **Kop:** Naast het SVB-portaal, een stap vooruit
 
 **Body:**
+Online PGB-software voor budgethouders en budgetbeheerders. (24 december 2026, verplaatst uit de hero; "PGB-software" linkt naar `/pgb-administratie-software/`)
+
 Je regelt je PGB al via het SVB-portaal. Declaraties indienen, zorgovereenkomsten beheren, betalingen volgen, dat blijft precies zoals het is. PGB Planner komt daar niet voor in de plaats.
 
 Wat het portaal laat zien, is wat er tot nu toe is uitgegeven. Wat je niet ziet, is waar dat naartoe leidt. Geef je deze maand iets meer uit aan een zorgverlener, dan werkt dat door in de rest van het jaar, maar dat verband zie je nergens totdat het budget zelf opraakt.
@@ -362,4 +364,4 @@ Voortgekomen uit de audit. Geen van deze zijn copy-beslissingen, maar wel dingen
 
 - **4 juli 2026:** doc aangemaakt. Hero en taalbankje bevroren vanuit eerdere sessie. Sprintplanning en meetlatten overgenomen. STATUS-labels (TODO/DRAFT/APPROVED) en besluitlogboek toegevoegd na feedback ChatGPT. "Waarom naast SVB" afgerond en op APPROVED gezet, na drie correctierondes: mechanisme ontbrak → mechanisme op verkeerde plek (invoerhandeling i.p.v. beslissing) → slotzin gescherpt met concreet anker en vooraf/achteraf-contrast. "Probleem/Excel" afgerond en op APPROVED gezet, met expliciete voorwaarden-check (geen verantwoordelijkheidsverschuiving, geen correctheidsgarantie). "Vertrouwensblok" afgerond en op APPROVED gezet, bewust compact gehouden; persoonlijke foto en uitgebreid ontstaansverhaal geparkeerd voor toekomstige "over mij"-pagina. "Voor wie" afgerond en op APPROVED gezet, gebaseerd op live site-screenshot: professionals-kaart verwijderd, drie survey-segmenten (ouder/eigen PGB/familie) vervangen "Budgethouders" en "PGB-professionals". "Zo werkt het" afgerond en op APPROVED gezet, gebaseerd op live site-screenshot: van vier naar drie stappen, "prognose" geschrapt, einde-jaar-framing verwijderd. "CTA's" afgerond en op APPROVED gezet, inclusief navbar-herziening (inloggen toegevoegd als tekstlink, "blijf op de hoogte" naar secundair). "FAQ" volledig afgerond en op APPROVED gezet (6 vragen), gebaseerd op live site-tekst met 70/30-aanpak; belangrijke feitelijke correctie ontdekt en hersteld (accountverwijdering is niet self-service). Resterend: meta descriptions, footer.
 - **6 juli 2026:** Read-only audit gedraaid en opgeslagen (`docs/audit/website-readonly-audit-2026-07-06.md`). Meta descriptions en Footer afgerond en op APPROVED gezet — **copy-fase daarmee volledig afgerond.** Meta: title + description sluiten aan op de hero, OG erft mee. Footer: tagline = compacte echo van de hero (niet "rust en overzicht", bewust vastgehouden aan "uitkomen"), jaartal via Astro-render, KvK 99317230, juridische links naar de canonieke app-pagina's (`app.pgbplanner.nl/privacy` en `/voorwaarden`), geen Inloggen in footer. Trial-CTA doel-URL vastgelegd: `app.pgbplanner.nl/registreer`. Pre-deploy cleanup-lijst toegevoegd (GA4→PostHog, losse privacypagina, placeholder-blog naar draft, pre-launch-taal op overige pagina's). App-repo fix uitgevoerd: voorwaarden art. 5.6 gecorrigeerd (14→21 dagen, geen automatische overgang); 5.4/5.5 bewust geparkeerd. Stale checklist- en open-vragen-regels bijgetrokken. Git: los blog/docs/infra-werk geparkeerd en gepusht op `feat/blog`; homepage-werk gaat op dezelfde branch verder (bewust geen nieuwe branch — de eerdere copy-commits stonden al op `feat/blog`).
-- **24 december 2026:** Hero aangevuld met de regel over 2027 en de tweede knop "Bekijk een voorbeeld", goedgekeurd door Jasin. Kop, titel en meta description ongewijzigd.
+- **24 december 2026:** Hero ingekort tot één alinea ("Met PGB Planner houd je ... ook voor 2027."), die de oude sub en de kort daarvoor toegevoegde 2027-regel vervangt: te veel tekst op mobiel. De zin over PGB-software staat nu aan het begin van "Waarom naast SVB". Tweede knop is "Bekijk een voorbeeld". Goedgekeurd door Jasin. Kop, titel en meta description ongewijzigd.
