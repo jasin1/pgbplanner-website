@@ -52,6 +52,7 @@ src/
 │   ├── bedankt-feedback.astro   # Thank-you after feedback (noindex, no header)
 │   ├── email-bevestigen.astro   # Email confirmation screen (noindex)
 │   ├── enquete/, enquete-gestopt/ # Tally survey embeds (index) + thank-you pages (bedankt); noindex, not in sitemap
+│   ├── enquete-meerdere-pgbs/   # Tally survey embed (index) + thank-you page (bedankt); noindex, not in sitemap
 │   ├── blog/index.astro         # Blog listing
 │   ├── blog/[...slug].astro     # Blog post renderer (prerendered, published posts only)
 │   └── api/contact.ts           # Contact form endpoint → reCAPTCHA check → n8n webhook

@@ -1,0 +1,15 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SurveyThanks from "../../components/SurveyThanks.astro";
+
+export const prerender = true;
+---
+
+<BaseLayout title="Dank je wel!" noindex={true}>
+  <SurveyThanks
+    heading="Dank je wel, hier heb ik veel aan!"
+    text="Ik ben mantelzorger en maakte PGB Planner om grip te houden op uren en budget. Benieuwd of jij in 2027 uitkomt met je pgb? Voor één pgb kun je het nu al gratis proberen."
+    buttonText="Bekijk PGB Planner"
+    href="https://www.pgbplanner.nl/pgb-administratie-software/?utm_source=tally&utm_medium=enquete&utm_campaign=2026-12-enquete-meerdere-pgbs&utm_content=bedankscherm"
+  />
+</BaseLayout>

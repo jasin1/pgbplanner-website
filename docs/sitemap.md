@@ -59,8 +59,13 @@ Update this file when pages are added, removed, or renamed.
 **Layout:** BaseLayout with `minimal={true}` (MinimalHeader: logo only; MinimalFooter: privacy link only), prerendered, + TallyEmbed component
 **Notes:** `noindex`, excluded from the XML sitemap. Tally's embed.js passes `?bron=` on to the hidden field `bron`; one link per channel, e.g. `/enquete?bron=<channel>`. Tally redirects to the thank-you page below on completion (setting in Tally)
 
-### /enquete/bedankt and /enquete-gestopt/bedankt (enquete/bedankt.astro, enquete-gestopt/bedankt.astro)
-**Purpose:** Thank-you pages after the survey, centered, with one primary button: /enquete/bedankt → /pgb-administratie-software/, /enquete-gestopt/bedankt → /
+### /enquete-meerdere-pgbs (enquete-meerdere-pgbs/index.astro)
+**Purpose:** Survey page for people who manage more than one pgb, embedded Tally form OQ0Y8p
+**Layout:** BaseLayout with `minimal={true}`, prerendered, + TallyEmbed component
+**Notes:** `noindex`, excluded from the XML sitemap. `?bron=` fills the hidden field `bron`, same as /enquete. Tally redirects to /enquete-meerdere-pgbs/bedankt/ on completion (setting in Tally)
+
+### /enquete/bedankt, /enquete-gestopt/bedankt and /enquete-meerdere-pgbs/bedankt (bedankt.astro in each folder)
+**Purpose:** Thank-you pages after the survey, centered, with one primary button: /enquete/bedankt → /pgb-administratie-software/, /enquete-gestopt/bedankt → /, /enquete-meerdere-pgbs/bedankt → /pgb-administratie-software/ with UTMs (`utm_content=bedankscherm`)
 **Layout:** BaseLayout (normal header, prerendered) + SurveyThanks component
 **Notes:** `noindex`, excluded from the XML sitemap
 

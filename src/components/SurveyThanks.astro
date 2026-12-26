@@ -2,16 +2,17 @@
 // Thank-you content after a Tally survey: centered text and one primary button
 // in the style of the header CTA (Header.astro, .btn.primary).
 interface Props {
+  heading?: string;
   text: string;
   buttonText: string;
   href: string;
 }
 
-const { text, buttonText, href } = Astro.props;
+const { heading = "Dank je wel!", text, buttonText, href } = Astro.props;
 ---
 
 <div class="survey-thanks">
-  <h1 class="font-color-l-blue">Dank je wel!</h1>
+  <h1 class="font-color-l-blue">{heading}</h1>
   <p>{text}</p>
   <a class="survey-thanks__btn" href={href}>{buttonText}</a>
 </div>

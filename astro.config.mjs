@@ -15,6 +15,8 @@ const excludedFromSitemap = [
   '/enquete-gestopt/',
   '/enquete-gestopt/bedankt/',
   '/registreer/', // korte link (video) die doorstuurt naar de app
+  '/enquete-meerdere-pgbs/',
+  '/enquete-meerdere-pgbs/bedankt/',
 ];
 
 // Sitemap <lastmod> per article: updatedDate from the frontmatter, otherwise pubDate.
